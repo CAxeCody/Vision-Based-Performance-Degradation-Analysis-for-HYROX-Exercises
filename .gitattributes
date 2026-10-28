@@ -1,0 +1,9 @@
+*.py text eol=lf
+*.md text eol=lf
+*.ini text eol=lf
+.gitignore text eol=lf
+requirements.txt text eol=lf
+
+# Preserve historical evidence and recorded artifact checksums byte for byte.
+archive/** -text
+results/wall_ball/** -text

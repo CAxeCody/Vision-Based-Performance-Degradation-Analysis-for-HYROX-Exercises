@@ -1,0 +1,9 @@
+# Python 3.10/3.11; verified locally with 3.10.12 (not Python 3.13).
+# opencv-contrib-python supplies cv2; do not also install opencv-python.
+mediapipe==0.10.21
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+scipy==1.15.2
+# Matplotlib is no longer a direct pipeline dependency (MediaPipe may install it).
+# Test runner is kept here for a single, reproducible course-project setup.
+pytest==8.3.5

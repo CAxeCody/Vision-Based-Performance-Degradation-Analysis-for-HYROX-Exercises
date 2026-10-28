@@ -1,0 +1,4 @@
+rep,cycle_duration_s,descent_s,ascent_to_extension_s,recovery_to_next_squat_s,bottom_knee_angle_deg,knee_rom_deg
+1,2.082,0.744,0.632,0.707,48.164,129.085
+2,2.045,0.706,0.632,0.706,42.825,133.153
+3,1.971,0.669,0.669,0.632,46.477,130.538
