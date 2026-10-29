@@ -1,0 +1,4 @@
+rep,start_frame,bottom_frame,extension_frame,end_frame,start_s,bottom_s,extension_s,end_s,target_hit,hyrox_valid_rep
+1,35,55,72,91,1.301,2.045,2.677,3.384,NOT_CHECKED,UNVERIFIED
+2,91,110,127,146,3.384,4.09,4.722,5.429,NOT_CHECKED,UNVERIFIED
+3,146,164,182,199,5.429,6.098,6.767,7.399,NOT_CHECKED,UNVERIFIED

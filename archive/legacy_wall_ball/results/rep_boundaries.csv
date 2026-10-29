@@ -1,0 +1,4 @@
+rep,start_frame,bottom_frame,end_frame,start_time_s,bottom_time_s,end_time_s
+1,27,55,82,1.004,2.045,3.049
+2,82,110,138,3.049,4.09,5.131
+3,138,164,192,5.131,6.098,7.139
