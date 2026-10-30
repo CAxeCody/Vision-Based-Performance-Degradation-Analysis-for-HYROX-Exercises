@@ -49,7 +49,7 @@ def test_other_exercises_use_common_contract_without_squat_events(exercise,tmp_p
     assert not (output/'wall_ball_frames.csv').exists()
 
 
-@pytest.mark.parametrize('exercise',['sandbag_lunge','burpee_broad_jump'])
+@pytest.mark.parametrize('exercise',['burpee_broad_jump'])
 def test_planned_exercises_are_not_advertised_as_implemented(exercise):
     with pytest.raises(NotImplementedError,match='not implemented'):
         get_exercise(exercise)
@@ -125,6 +125,6 @@ def test_real_pipeline_is_independent_of_archive_and_old_csv(monkeypatch,tmp_pat
 def test_cli_rejects_planned_exercise_before_reading_video():
     root=Path(__file__).resolve().parents[1]
     result=subprocess.run([sys.executable,'-B',str(root/'src/run_shared_pipeline.py'),
-        '--video','nonexistent.mp4','--exercise','sandbag_lunge'],cwd=root,capture_output=True,text=True)
+        '--video','nonexistent.mp4','--exercise','burpee_broad_jump'],cwd=root,capture_output=True,text=True)
     assert result.returncode==2
     assert 'not implemented' in result.stderr

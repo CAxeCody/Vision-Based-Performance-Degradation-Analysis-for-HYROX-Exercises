@@ -2,7 +2,8 @@
 from importlib import import_module
 from ..schemas import EXERCISES
 
-MODULES = {"wall_ball": "hyrox.exercises.wall_ball"}
+MODULES = {"wall_ball": "hyrox.exercises.wall_ball",
+           "sandbag_lunge": "hyrox.exercises.sandbag_lunge"}
 
 
 def get_exercise(name):

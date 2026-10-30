@@ -19,7 +19,9 @@ or explicit raw pose cache -> load_pose_cache
 It does not read historical CSVs, invoke MediaPipe, or write pipeline outputs.
 Those responsibilities belong to the shared pipeline.
 
-For example, add `src/hyrox/exercises/sandbag_lunge.py`:
+The following skeleton illustrates the contract. Sandbag Lunges now have a real
+implementation in `src/hyrox/exercises/sandbag_lunge.py`; see
+`SANDBAG_LUNGES.md` for its detector and limitations:
 
 ```python
 from hyrox.contracts import ExerciseResult
@@ -58,9 +60,9 @@ Then run:
 ```
 
 Burpee Broad Jumps follow the same pattern with `burpee_broad_jump.py` and
-`burpee_broad_jump`. Only Wall Ball is currently implemented. The other names are
-valid schema identifiers, but the CLI reports them as unimplemented until a real
-module is registered. Interface fixtures in tests are not real detectors.
+`burpee_broad_jump`. Wall Ball and Sandbag Lunges are implemented. Burpee Broad
+Jumps remain an unimplemented schema identifier. Interface fixtures in tests
+are not real detectors.
 
 ## Shared and exercise-specific responsibilities
 
