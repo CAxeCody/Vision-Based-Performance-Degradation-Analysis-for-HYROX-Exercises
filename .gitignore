@@ -14,5 +14,6 @@ archive/legacy_wall_ball/results/reps_v2/
 
 # Local environment and regenerable outputs
 .venv-phase1/
+.venv-hyrox/
 outputs/
 .pytest_cache/

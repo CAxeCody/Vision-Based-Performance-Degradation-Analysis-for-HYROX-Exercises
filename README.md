@@ -4,7 +4,7 @@ A shared computer vision pipeline for a three-person CIS 5810 project:
 input video -> MediaPipe -> raw pose cache -> pixel-space geometry and signal
 processing -> feature extraction -> exercise segmentation -> structured outputs.
 
-**Wall Ball is the first implemented exercise.** Sandbag Lunges and Burpee Broad
+**Wall Ball and a conservative Sandbag Lunge baseline are implemented.** Burpee Broad
 Jumps are planned. Learning-based refinement, ball detection, Valid/No Rep
 classification, and AQA are not implemented.
 
@@ -29,6 +29,16 @@ environment, replace `.venv-phase1` with `.venv` in these commands.
 The pipeline reuses a matching cache and runs MediaPipe only on a cache miss.
 Alternatively, replace `--video` with `--pose-cache <raw-cache.npz>` to avoid
 inference entirely. No historical CSV, Archive input, or `--segment` flag is needed.
+
+Run the walking-lunge baseline with Cody's existing environment:
+
+```powershell
+.\.venv-hyrox\Scripts\python.exe -B src/run_shared_pipeline.py --video data/sandbag_lunges/sl1.mp4 --exercise sandbag_lunge
+```
+
+One single-leg descent/recovery counts as one repetition. Both legs must have
+usable knee evidence; front-view projection and occlusion can cause substantial
+undercounting. See [the baseline definition and limitations](docs/SANDBAG_LUNGES.md).
 
 Each run creates `outputs/runs/<video_id>/<run_id>/`. Use
 `--output-root results/wall_ball` to retain a curated run. Existing videos,
@@ -58,7 +68,8 @@ archive/                    Historical experiments; never production inputs
 
 Common outputs are `frames.csv`, `repetitions.csv`, `events.json`,
 `reliability.json`, and `manifest.json`. Wall Ball adds `wall_ball_frames.csv`
-and `wall_ball_repetitions.csv`. Raw visibility, missing observations, and
+and `wall_ball_repetitions.csv`. Lunges add `sandbag_lunge_frames.csv` and
+`sandbag_lunge_repetitions.csv`. Raw visibility, missing observations, and
 interpolation flags are preserved. Joint angles use pixel coordinates. All
 candidate repetitions remain `unverified`; target contact is `NOT_CHECKED`.
 The manifest references the separate raw-pose NPZ cache and its SHA-256.
