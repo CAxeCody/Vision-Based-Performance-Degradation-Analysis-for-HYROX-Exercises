@@ -15,5 +15,6 @@ archive/video_renders/
 
 # Local environment and regenerable outputs
 .venv-phase1/
+.venv-hyrox/
 outputs/
 .pytest_cache/
