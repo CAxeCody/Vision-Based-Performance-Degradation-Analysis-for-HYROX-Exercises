@@ -7,3 +7,6 @@ requirements.txt text eol=lf
 # Preserve historical evidence and recorded artifact checksums byte for byte.
 archive/** -text
 results/wall_ball/** -text
+
+# Published result checksums must survive checkout unchanged.
+results/latest_wall_ball/** -text

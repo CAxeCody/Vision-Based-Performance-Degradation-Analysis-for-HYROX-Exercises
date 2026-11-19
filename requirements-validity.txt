@@ -1,0 +1,3 @@
+# Optional depth MLP inference. Shared pipeline and human reviews do not need Torch.
+-r requirements.txt
+torch==2.5.1

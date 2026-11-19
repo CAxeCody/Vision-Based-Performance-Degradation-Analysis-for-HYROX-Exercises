@@ -1,0 +1,274 @@
+{
+  "bottoms": [
+    {
+      "bottom_frame": 38,
+      "bottom_s": 1.2666666666666666,
+      "bottom_knee_deg": 48.186055469091,
+      "prominence_deg": 128.06182921909914
+    },
+    {
+      "bottom_frame": 93,
+      "bottom_s": 3.1,
+      "bottom_knee_deg": 46.56081940422714,
+      "prominence_deg": 129.74701005674538
+    },
+    {
+      "bottom_frame": 149,
+      "bottom_s": 4.966666666666667,
+      "bottom_knee_deg": 47.46487839619227,
+      "prominence_deg": 129.14477685094624
+    },
+    {
+      "bottom_frame": 205,
+      "bottom_s": 6.833333333333333,
+      "bottom_knee_deg": 47.741273358246914,
+      "prominence_deg": 129.5361193501824
+    },
+    {
+      "bottom_frame": 260,
+      "bottom_s": 8.666666666666666,
+      "bottom_knee_deg": 44.42134077693065,
+      "prominence_deg": 133.8088018082201
+    },
+    {
+      "bottom_frame": 313,
+      "bottom_s": 10.433333333333334,
+      "bottom_knee_deg": 47.52227022761258,
+      "prominence_deg": 128.3395728874675
+    },
+    {
+      "bottom_frame": 368,
+      "bottom_s": 12.266666666666667,
+      "bottom_knee_deg": 46.76189019265328,
+      "prominence_deg": 129.68738011687375
+    },
+    {
+      "bottom_frame": 422,
+      "bottom_s": 14.066666666666666,
+      "bottom_knee_deg": 48.457854452050114,
+      "prominence_deg": 130.16930696293855
+    },
+    {
+      "bottom_frame": 477,
+      "bottom_s": 15.9,
+      "bottom_knee_deg": 49.4063386720349,
+      "prominence_deg": 128.34687812179834
+    },
+    {
+      "bottom_frame": 531,
+      "bottom_s": 17.7,
+      "bottom_knee_deg": 45.90236279704557,
+      "prominence_deg": 132.71566080158829
+    },
+    {
+      "bottom_frame": 585,
+      "bottom_s": 19.5,
+      "bottom_knee_deg": 47.3876274262732,
+      "prominence_deg": 128.3371802129031
+    },
+    {
+      "bottom_frame": 640,
+      "bottom_s": 21.333333333333332,
+      "bottom_knee_deg": 48.561137911861465,
+      "prominence_deg": 128.25569083432703
+    },
+    {
+      "bottom_frame": 695,
+      "bottom_s": 23.166666666666668,
+      "bottom_knee_deg": 47.216011101596635,
+      "prominence_deg": 129.98977869011094
+    },
+    {
+      "bottom_frame": 748,
+      "bottom_s": 24.933333333333334,
+      "bottom_knee_deg": 47.686784875100116,
+      "prominence_deg": 130.14409290124962
+    },
+    {
+      "bottom_frame": 802,
+      "bottom_s": 26.733333333333334,
+      "bottom_knee_deg": 41.815494711795154,
+      "prominence_deg": 137.37800015970112
+    },
+    {
+      "bottom_frame": 857,
+      "bottom_s": 28.566666666666666,
+      "bottom_knee_deg": 43.22228234810191,
+      "prominence_deg": 134.42955277387918
+    },
+    {
+      "bottom_frame": 912,
+      "bottom_s": 30.4,
+      "bottom_knee_deg": 46.29388955373042,
+      "prominence_deg": 129.54142491713532
+    },
+    {
+      "bottom_frame": 968,
+      "bottom_s": 32.266666666666666,
+      "bottom_knee_deg": 44.64711067363747,
+      "prominence_deg": 133.51175718973673
+    }
+  ],
+  "boundaries": [
+    {
+      "rep_id": 1,
+      "candidate_id": 1,
+      "start_frame": 15,
+      "bottom_frame": 38,
+      "extension_frame": 53,
+      "end_frame": 69,
+      "complete": 1
+    },
+    {
+      "rep_id": 2,
+      "candidate_id": 2,
+      "start_frame": 69,
+      "bottom_frame": 93,
+      "extension_frame": 108,
+      "end_frame": 130,
+      "complete": 1
+    },
+    {
+      "rep_id": 3,
+      "candidate_id": 3,
+      "start_frame": 130,
+      "bottom_frame": 149,
+      "extension_frame": 164,
+      "end_frame": 179,
+      "complete": 1
+    },
+    {
+      "rep_id": 4,
+      "candidate_id": 4,
+      "start_frame": 179,
+      "bottom_frame": 205,
+      "extension_frame": 219,
+      "end_frame": 235,
+      "complete": 1
+    },
+    {
+      "rep_id": 5,
+      "candidate_id": 5,
+      "start_frame": 235,
+      "bottom_frame": 260,
+      "extension_frame": 274,
+      "end_frame": 290,
+      "complete": 1
+    },
+    {
+      "rep_id": 6,
+      "candidate_id": 6,
+      "start_frame": 290,
+      "bottom_frame": 313,
+      "extension_frame": 328,
+      "end_frame": 342,
+      "complete": 1
+    },
+    {
+      "rep_id": 7,
+      "candidate_id": 7,
+      "start_frame": 342,
+      "bottom_frame": 368,
+      "extension_frame": 383,
+      "end_frame": 392,
+      "complete": 1
+    },
+    {
+      "rep_id": 8,
+      "candidate_id": 8,
+      "start_frame": 392,
+      "bottom_frame": 422,
+      "extension_frame": 438,
+      "end_frame": 449,
+      "complete": 1
+    },
+    {
+      "rep_id": 9,
+      "candidate_id": 9,
+      "start_frame": 449,
+      "bottom_frame": 477,
+      "extension_frame": 491,
+      "end_frame": 507,
+      "complete": 1
+    },
+    {
+      "rep_id": 10,
+      "candidate_id": 10,
+      "start_frame": 507,
+      "bottom_frame": 531,
+      "extension_frame": 546,
+      "end_frame": 564,
+      "complete": 1
+    },
+    {
+      "rep_id": 11,
+      "candidate_id": 11,
+      "start_frame": 564,
+      "bottom_frame": 585,
+      "extension_frame": 600,
+      "end_frame": 612,
+      "complete": 1
+    },
+    {
+      "rep_id": 12,
+      "candidate_id": 12,
+      "start_frame": 612,
+      "bottom_frame": 640,
+      "extension_frame": 655,
+      "end_frame": 671,
+      "complete": 1
+    },
+    {
+      "rep_id": 13,
+      "candidate_id": 13,
+      "start_frame": 671,
+      "bottom_frame": 695,
+      "extension_frame": 710,
+      "end_frame": 726,
+      "complete": 1
+    },
+    {
+      "rep_id": 14,
+      "candidate_id": 14,
+      "start_frame": 726,
+      "bottom_frame": 748,
+      "extension_frame": 763,
+      "end_frame": 777,
+      "complete": 1
+    },
+    {
+      "rep_id": 15,
+      "candidate_id": 15,
+      "start_frame": 777,
+      "bottom_frame": 802,
+      "extension_frame": 817,
+      "end_frame": 825,
+      "complete": 1
+    },
+    {
+      "rep_id": 16,
+      "candidate_id": 16,
+      "start_frame": 825,
+      "bottom_frame": 857,
+      "extension_frame": 872,
+      "end_frame": 879,
+      "complete": 1
+    },
+    {
+      "rep_id": 17,
+      "candidate_id": 17,
+      "start_frame": 879,
+      "bottom_frame": 912,
+      "extension_frame": 927,
+      "end_frame": 944,
+      "complete": 1
+    }
+  ],
+  "exclusions": [
+    {
+      "candidate_id": 18,
+      "bottom_frame": 968,
+      "reason": "start or next descent not visible: incomplete cycle"
+    }
+  ]
+}

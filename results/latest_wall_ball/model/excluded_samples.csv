@@ -1,0 +1,5 @@
+sample_id,rep_id,frame,seconds,reason,training_eligible,human_depth
+WB35DA856_06,6,381,12.7,User confirmed mixed-person / wrong-target pose; exclude regardless of predicted depth color,False,"Sufficient per user, but unusable pose features"
+WB35DA856_07,7,436,14.533333333333333,User confirmed mixed-person / wrong-target pose; exclude regardless of predicted depth color,False,"Sufficient per user, but unusable pose features"
+WB35DA856_09,9,556,18.533333333333335,User confirmed mixed-person / wrong-target pose; exclude regardless of predicted depth color,False,"Sufficient per user, but unusable pose features"
+WB35DA856_11,11,676,22.533333333333335,User confirmed mixed-person / wrong-target pose; exclude regardless of predicted depth color,False,"Sufficient per user, but unusable pose features"

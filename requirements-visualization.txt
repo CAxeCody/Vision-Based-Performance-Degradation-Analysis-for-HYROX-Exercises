@@ -1,0 +1,3 @@
+# Optional readable TrueType video overlay; no pose/model dependencies changed.
+-r requirements.txt
+Pillow>=10.4,<13

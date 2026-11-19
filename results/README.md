@@ -1,5 +1,9 @@
 # Curated production results
 
+Start with [the latest Wall Ball snapshot](latest_wall_ball/README.md). It contains
+one current model and one latest rendered example. Older records below were
+already tracked; no earlier model or render versions are included in this update.
+
 `wall_ball/2746e9f7bedd37f9/20261028T070734Z-fe92811e/` contains the post-cleanup
 production run: 213 frames and three candidate repetitions. It includes common
 frame/rep CSVs, Wall Ball supplements, events, reliability, and a manifest.
