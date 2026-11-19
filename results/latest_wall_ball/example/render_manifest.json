@@ -1,0 +1,62 @@
+{
+  "video": "LOCAL_ONLY/cdbfc8e72fb9ea7693787e1bfee584f8.mp4",
+  "video_sha256": "1124d527a0f4ac0fe8734f3383d17393187f197745a1e220f074bb1bd79ce2fc",
+  "assessment_dir": "outputs/wall_ball_assessment/1124d527a0f4ac0f/20261118T215014Z-eba83f22",
+  "assessment_sha256": "22d0ebc3a36e1c587913e4ba95d6a58a7b0347ab33d197c469c7558c57c1273d",
+  "validity_sha256": "15aad212d13ff82dc2b49f9ec0e5ac7fac0be525ee89c1e4dfd096c40ed7b4ac",
+  "output": "outputs/wall_ball_videos/1124d527a0f4ac0f/20261118T215108Z-4749d689/annotated.mp4",
+  "output_sha256": "afca6af3db694e37f0c10e3e968a68e42a2017659d79741f6ab80910a8613774",
+  "fps": 30.0,
+  "frames": 992,
+  "width": 592,
+  "height": 1280,
+  "font": "LOCAL_ONLY/arial.ttf",
+  "count_event": "Once per accepted rep at bottom_frame; offline finalized depth labels",
+  "final_counts": {
+    "green": 17,
+    "yellow": 0,
+    "red": 0,
+    "Unverified": 0
+  },
+  "label_field": "depth_color; human corrections already resolved",
+  "yellow": "Acceptable but borderline depth",
+  "counts_are_full_valid_reps": false,
+  "display_labels": {
+    "green": "Fully Valid",
+    "yellow": "Borderline Valid",
+    "red": "Invalid",
+    "Unverified": "Unverified",
+    "Pending": "Pending"
+  },
+  "source_label_visible": false,
+  "skeleton": {
+    "source": "Raw cached MediaPipe image landmarks",
+    "min_visibility": 0.7,
+    "missing_bones": "Not drawn",
+    "color": "Current resolved depth; pending cyan",
+    "neck": "Display-only midpoint of visible shoulders"
+  },
+  "audio": "Silent analysis copy; FFmpeg unavailable",
+  "codec": "MPEG-4 Part 2",
+  "previews": [
+    "preview_1.png",
+    "preview_2.png",
+    "preview_3.png",
+    "preview_4.png",
+    "preview_5.png",
+    "preview_6.png",
+    "preview_7.png",
+    "preview_8.png",
+    "preview_9.png",
+    "preview_10.png",
+    "preview_11.png",
+    "preview_12.png",
+    "preview_13.png",
+    "preview_14.png",
+    "preview_15.png",
+    "preview_16.png",
+    "preview_17.png",
+    "preview_final.png"
+  ],
+  "limitation": "Offline CFR frame/fps timing; excludes rejected segmentation candidates; no ball-target certification"
+}

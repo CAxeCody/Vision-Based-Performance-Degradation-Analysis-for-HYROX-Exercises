@@ -1,0 +1,57 @@
+{
+  "classes": [
+    "red",
+    "yellow",
+    "green"
+  ],
+  "label_semantics": {
+    "red": "insufficient_depth",
+    "yellow": "acceptable_borderline_depth",
+    "green": "sufficient_depth_with_margin",
+    "Unverified": "insufficient_evidence"
+  },
+  "features": [
+    "depth_p10",
+    "depth_median",
+    "depth_p90",
+    "stable_peak3",
+    "depth_mean",
+    "depth_std"
+  ],
+  "seeds": [
+    5810,
+    5811,
+    5812
+  ],
+  "primary_seed": 5810,
+  "epochs": 400,
+  "lr": 0.005,
+  "weight_decay": 0.001,
+  "architecture": "6->8 ReLU dropout0.1->4 ReLU->3 logits",
+  "parameters": 107,
+  "training_samples": 147,
+  "total_samples": 157,
+  "training_counts": {
+    "green": 129,
+    "yellow": 9,
+    "red": 9
+  },
+  "normalization": "Train only",
+  "holdout": "Unchanged WB05 ten green samples; no red/yellow holdout evidence",
+  "new_clip_role": "35da856:17 in train,4 pose-contaminated excluded; no longer independent test",
+  "labels": "Human-confirmed, no pseudo-labels",
+  "selection": "Fixed400epochs; preselected seed5810; no test-driven tuning",
+  "decoder_red_yellow_margin": 0.03,
+  "previous_dataset_sha256": "661e38569644817b364eafd0f23e2e242f7398d9b5f2aa56d51f142f31d12b99",
+  "recipe_sha256": "81f64cfff969c2e9f9bf3376d8d006f5a800111927f47a438d26978d454ecbe4",
+  "new_video_sha256": "2a20547c9aafcb55e4607ab211058be3792bcd2e8c7164a64ad04e43ce9540a0",
+  "raw_cache_sha256": "cab4756c385d7f72443e513931663180aa662be2f33266f1fdac0059b9f9e80d",
+  "excluded_rep_ids": [
+    6,
+    7,
+    9,
+    11
+  ],
+  "source_groups_disjoint": true,
+  "cross_subject_claim": false
+}

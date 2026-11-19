@@ -1,0 +1,5 @@
+# Optional local CPU tensor preparation; production requirements remain separate.
+# Install requirements.txt first. No model weights or training are included.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1+cpu
+matplotlib==3.10.1

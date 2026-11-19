@@ -11,6 +11,7 @@ data/
 # Local archived video clips; CSV/PNG/Markdown evidence can be tracked separately
 archive/legacy_wall_ball/results/reps/
 archive/legacy_wall_ball/results/reps_v2/
+archive/video_renders/
 
 # Local environment and regenerable outputs
 .venv-phase1/

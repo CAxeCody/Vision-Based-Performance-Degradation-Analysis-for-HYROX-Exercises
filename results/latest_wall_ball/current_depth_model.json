@@ -1,0 +1,22 @@
+{
+  "version": "depth_semantic_v3",
+  "checkpoint": "results/latest_wall_ball/model/semantic_mlp_seed5810_final.pt",
+  "checkpoint_sha256": "2afe88f7101e87c03d071c03be7ec5fc61135413d6de50a6205f17e3b9428394",
+  "primary_seed": 5810,
+  "red_yellow_margin": 0.03,
+  "training_samples": 147,
+  "training_counts": {
+    "green": 129,
+    "yellow": 9,
+    "red": 9
+  },
+  "wb259838_role": "training",
+  "optional_inference_only": true,
+  "wb35da856_role": "17 retained training samples;4 mixed-person pose samples excluded",
+  "excluded_35da856_rep_ids": [
+    6,
+    7,
+    9,
+    11
+  ]
+}
