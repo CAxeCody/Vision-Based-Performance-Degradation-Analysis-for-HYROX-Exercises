@@ -1,0 +1,39 @@
+{
+  "feature_version": "lunge_projected_knee_gap_v1",
+  "annotations": {
+    "path": "D:\\UPenn\\GRASP\\CIS5810\\Final_Project\\Vision-Based-Performance-Degradation-Analysis-for-HYROX-Exercises\\annotations\\sandbag_lunge_bottoms.csv",
+    "sha256": "69355d7772bc993a4a0a3bbdd0bdfb7f8213073056ae20bcac697a287febf912"
+  },
+  "samples": 21,
+  "usable_complete_samples": 12,
+  "quality_labels_available": 0,
+  "split_policy": "Human must group linked source videos/views and assign subjects before training",
+  "input_caches": {
+    "sl1.mp4": {
+      "path": "D:\\UPenn\\GRASP\\CIS5810\\Final_Project\\Vision-Based-Performance-Degradation-Analysis-for-HYROX-Exercises\\outputs\\pose_cache\\pose-59aabe9d9491abc9b01053c34909fb8f57b2b5443b84778d348d254efc20461b.npz",
+      "sha256": "fda76090927c7b95b8e14606a07db3542eb07ea9e377f16f1400e21f94eb4df5",
+      "video_sha256": "3f55c5b53c0b1a5b9e385453e623cf741020d9e68754ea276495407a6b689b73"
+    },
+    "sl2.mp4": {
+      "path": "D:\\UPenn\\GRASP\\CIS5810\\Final_Project\\Vision-Based-Performance-Degradation-Analysis-for-HYROX-Exercises\\outputs\\pose_cache\\pose-63c22b578cf15d820bcbf8140d67b2540e60da40419bc56f3c022f644c4efb14.npz",
+      "sha256": "0e043a98152fd38e68e7391732b5d2a8ac2c2aebaf874d24e90908b39ae9fc89",
+      "video_sha256": "0efee2c4858cfa4965d0eef16710a3e0edc3c728e6a2a77a26fa7c6498321a87"
+    },
+    "test.mp4": {
+      "path": "D:\\UPenn\\GRASP\\CIS5810\\Final_Project\\Vision-Based-Performance-Degradation-Analysis-for-HYROX-Exercises\\outputs\\pose_cache\\pose-7d5ce75a1ae33a672907b73ad00ed0c8415c4f40804aa6a8810998a0d43f5d75.npz",
+      "sha256": "eeee9e9fa78cc3b7d67ba516e0f84799e21e08d91b92fa3c6496de346d2560b0",
+      "video_sha256": "696ed5cb190d2f4fdf403e7dbd7b64afb880073b2a6fbfe717ee40e0b3314877"
+    },
+    "sl3.mp4": {
+      "path": "D:\\UPenn\\GRASP\\CIS5810\\Final_Project\\Vision-Based-Performance-Degradation-Analysis-for-HYROX-Exercises\\outputs\\pose_cache\\pose-bf2e0acab62eda4190d31005e5c5338aacf691988f3159d1e9ae6467f315e5a0.npz",
+      "sha256": "7dc5b7c651cd9712742cd273f3d3b76004233d7b5925c7144e8cb608ecc79b54",
+      "video_sha256": "ffc2f7fc6c2def3db0ace111de18503014773ccb8186806f3e3c076d20a086f8"
+    },
+    "sl4.mp4": {
+      "path": "D:\\UPenn\\GRASP\\CIS5810\\Final_Project\\Vision-Based-Performance-Degradation-Analysis-for-HYROX-Exercises\\outputs\\pose_cache\\pose-dad8d787542017a6231e682e7cf66bf228a26dee96cfbd18d3379df488b23288.npz",
+      "sha256": "9cccf6af41b24a1cfb5bc1e7db362f951c2b618d184d61d0a5b46205c9290cbb",
+      "video_sha256": "c3acd088ae9cc30fda68bb35a811cefba44fa59d1d14536dc7d136107a4c8864"
+    }
+  },
+  "feature_source_sha256": "6750193cce64b3615a1c166c69b35727ddc4eaf4a3982a926e4461b55717e0c1"
+}

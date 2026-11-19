@@ -1,0 +1,4 @@
+seed,train_correct,train_total,validation_correct,validation_total,test_correct,test_total,final_training_balanced_ce
+5810,23,24,2,2,3,3,0.09564116509785706
+5811,23,24,2,2,3,3,0.062192163519590886
+5812,23,24,2,2,3,3,0.051680119454959046

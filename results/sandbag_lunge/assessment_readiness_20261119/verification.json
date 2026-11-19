@@ -1,0 +1,21 @@
+{
+  "local_tests": {
+    "passed": 74,
+    "skipped": 2
+  },
+  "regression": "All five videos: common frame/rep and lunge supplement CSVs identical after excluding run_id; events identical",
+  "manual_records": 21,
+  "complete_records": 18,
+  "feature_usable_complete_records": 12,
+  "actual_quality_labels": 0,
+  "trained_real_model": false,
+  "remote_refs": {
+    "main": "f0c1b2e",
+    "wall_ball_feature": "6807cb7"
+  },
+  "source_hashes": {
+    "src\\hyrox\\semantic_mlp.py": "78148b438bd548074addd3fa33bfd974f522c2509e44260b829ca9650096d1ec",
+    "src\\hyrox\\exercises\\sandbag_lunge_depth.py": "6750193cce64b3615a1c166c69b35727ddc4eaf4a3982a926e4461b55717e0c1",
+    "src\\train_lunge_depth_mlp.py": "494922c38b43604aedeffae0e1315cabc82a3b04e30cac2243f18fc07871eec7"
+  }
+}

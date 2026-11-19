@@ -1,0 +1,113 @@
+{
+  "train": {
+    "samples": 24,
+    "accuracy": 0.9583333333333334,
+    "confusion_rows_truth_columns_prediction": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        22
+      ]
+    ],
+    "per_class": {
+      "yellow": {
+        "reference_count": 1,
+        "predicted_count": 2,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666
+      },
+      "green": {
+        "reference_count": 23,
+        "predicted_count": 22,
+        "precision": 1.0,
+        "recall": 0.9565217391304348,
+        "f1": 0.9777777777777777
+      }
+    },
+    "class_order": [
+      "yellow",
+      "green"
+    ],
+    "all_classes_in_reference": true,
+    "balanced_accuracy_all_classes": 0.9782608695652174,
+    "macro_f1_all_classes": 0.8222222222222222
+  },
+  "validation": {
+    "samples": 2,
+    "accuracy": 1.0,
+    "confusion_rows_truth_columns_prediction": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "per_class": {
+      "yellow": {
+        "reference_count": 0,
+        "predicted_count": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "green": {
+        "reference_count": 2,
+        "predicted_count": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "class_order": [
+      "yellow",
+      "green"
+    ],
+    "all_classes_in_reference": false,
+    "balanced_accuracy_all_classes": null,
+    "macro_f1_all_classes": null
+  },
+  "test": {
+    "samples": 3,
+    "accuracy": 1.0,
+    "confusion_rows_truth_columns_prediction": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "per_class": {
+      "yellow": {
+        "reference_count": 0,
+        "predicted_count": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "green": {
+        "reference_count": 3,
+        "predicted_count": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "class_order": [
+      "yellow",
+      "green"
+    ],
+    "all_classes_in_reference": false,
+    "balanced_accuracy_all_classes": null,
+    "macro_f1_all_classes": null
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "train": [
+    "sl1.mp4",
+    "sl2.mp4",
+    "sl3.mp4",
+    "sl4.mp4",
+    "sl5.mp4",
+    "sl6.mp4",
+    "sl7.mp4",
+    "sl10.mp4",
+    "sl12.mp4",
+    "test.mp4"
+  ],
+  "validation": [
+    "sl8.mp4",
+    "sl9.mp4"
+  ],
+  "test": [
+    "sl11.mp4",
+    "sl13.mp4",
+    "sl14.mp4"
+  ],
+  "task": "yellow_green",
+  "source_group_policy": {
+    "sl1.mp4": "window_venue_sources",
+    "sl5.mp4": "window_venue_sources",
+    "sl6.mp4": "window_venue_sources",
+    "sl3.mp4": "front_competition_sources",
+    "sl4.mp4": "front_competition_sources",
+    "test.mp4": "front_competition_sources",
+    "sl11.mp4": "indoor_gym_sources",
+    "sl13.mp4": "indoor_gym_sources",
+    "sl14.mp4": "indoor_gym_sources",
+    "sl7.mp4": "similar_competition_setting",
+    "sl12.mp4": "similar_competition_setting"
+  },
+  "red_rule": "Clearly visible rear knee non-contact at true bottom; no automatic red rule implemented",
+  "primary_seed": 5810,
+  "additional_seeds": [
+    5811,
+    5812
+  ],
+  "epochs": 400,
+  "selection": "preselected primary; final epoch; no test tuning",
+  "limitation": "Subject identity unknown; coarse visual filming-context grouping is conservative but cannot certify independence of all source edits. All usable yellow samples occur in one training source. Holdouts have no usable yellow or red.",
+  "annotation_sha256": "98b6dd833c0623cc92a2bae2787948c37d90d872209fd9b08420beb284895bee",
+  "dataset_sha256": "583ec57d4d614c2cfdbd5cf576151c7f462f2308d53f38dc7dac4088488d48ba",
+  "qc_scope": "Assistant reviewed 32 usable bottom screenshots; not exhaustive frame-window joint ground truth",
+  "qc_exclusions": [
+    {
+      "video": "sl6.mp4",
+      "manual_rep_id": 1,
+      "reason": "Observed shoulder/hip joints belong to standing background person in bottom screenshot"
+    },
+    {
+      "video": "sl10.mp4",
+      "manual_rep_id": 8,
+      "reason": "Rear ankle assignment ambiguous where foreground and background shoes overlap"
+    },
+    {
+      "video": "sl10.mp4",
+      "manual_rep_id": 9,
+      "reason": "Rear ankle falls on background person shoe in bottom screenshot"
+    }
+  ]
+}

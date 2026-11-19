@@ -1,0 +1,20 @@
+{
+  "groups": [
+    {
+      "leading_leg": "left",
+      "usable_repetitions": 1,
+      "status": "insufficient_same_side_repetitions",
+      "minimum_repetitions": 6,
+      "interpretation": "descriptive movement change only; no physiological fatigue label"
+    },
+    {
+      "leading_leg": "right",
+      "usable_repetitions": 1,
+      "status": "insufficient_same_side_repetitions",
+      "minimum_repetitions": 6,
+      "interpretation": "descriptive movement change only; no physiological fatigue label"
+    }
+  ],
+  "limitation": "Detected reps only; missing detections bias trends and intervals. No fatigue score or coordinated-motion classifier.",
+  "interval_semantics": "Previous detected bottom, not guaranteed consecutive true repetitions."
+}
