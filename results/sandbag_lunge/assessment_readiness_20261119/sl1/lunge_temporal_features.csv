@@ -1,3 +1,0 @@
-run_id,video_id,exercise,rep_id,bottom_s,leading_leg,duration_s,descent_s,ascent_s,ascent_descent_ratio,previous_detected_bottom_interval_s,feature_reliability,eligible_for_trend,left_knee_rom_deg,right_knee_rom_deg,left_max_torso_lean_deg,right_max_torso_lean_deg
-20261119T175035Z-fb1f0724,3f55c5b53c0b1a5b,sandbag_lunge,1,1.3333333333333333,right,0.8,0.23333333333333334,0.5333333333333333,2.2857142857142856,,OK,1,58.999859697428505,82.43952707604069,22.595941190853676,22.22860424625058
-20261119T175035Z-fb1f0724,3f55c5b53c0b1a5b,sandbag_lunge,2,2.7333333333333334,left,0.9,0.26666666666666666,0.6,2.25,1.4000000000000001,OK,1,84.24454085759008,57.16564341354707,29.692592015770444,29.541105072980574

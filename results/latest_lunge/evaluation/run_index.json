@@ -1,0 +1,74 @@
+[
+  {
+    "video": "sl1.mp4",
+    "repetitions": 2,
+    "output": "outputs\\runs\\3f55c5b53c0b1a5b\\20261029T215405Z-aee66f27",
+    "bottom_frames": [
+      40,
+      82
+    ],
+    "exclusions": [
+      {
+        "candidate_id": 1,
+        "bottom_frame": 0,
+        "reason": "incomplete cycle: extension missing at clip edge or pose gap"
+      }
+    ]
+  },
+  {
+    "video": "sl2.mp4",
+    "repetitions": 5,
+    "output": "outputs\\runs\\0efee2c4858cfa49\\20261029T215406Z-08691b51",
+    "bottom_frames": [
+      23,
+      59,
+      94,
+      130,
+      259
+    ],
+    "exclusions": [
+      {
+        "candidate_id": 5,
+        "bottom_frame": 158,
+        "reason": "multiple minima without a separate extension transition"
+      },
+      {
+        "candidate_id": 6,
+        "bottom_frame": 191,
+        "reason": "multiple minima without a separate extension transition"
+      }
+    ]
+  },
+  {
+    "video": "sl3.mp4",
+    "repetitions": 1,
+    "output": "outputs\\runs\\ffc2f7fc6c2def3d\\20261029T215407Z-408edf16",
+    "bottom_frames": [
+      130
+    ],
+    "exclusions": []
+  },
+  {
+    "video": "sl4.mp4",
+    "repetitions": 0,
+    "output": "outputs\\runs\\c3acd088ae9cc30f\\20261029T215409Z-09b32fdc",
+    "bottom_frames": [],
+    "exclusions": [
+      {
+        "candidate_id": 1,
+        "bottom_frame": 52,
+        "reason": "incomplete cycle: extension missing at clip edge or pose gap"
+      }
+    ]
+  },
+  {
+    "video": "test.mp4",
+    "repetitions": 2,
+    "output": "outputs\\runs\\696ed5cb190d2f4f\\20261029T215410Z-91d09245",
+    "bottom_frames": [
+      29,
+      162
+    ],
+    "exclusions": []
+  }
+]

@@ -1,4 +1,8 @@
-# Curated production results
+# Curated results
+
+- [Latest Sandbag Lunge snapshot](latest_lunge/README.md): model, example video,
+  training evidence and detection evaluation in one directory.
+- `wall_ball/`: the retained original Wall Ball baseline result described below.
 
 `wall_ball/2746e9f7bedd37f9/20261028T070734Z-fe92811e/` contains the post-cleanup
 production run: 213 frames and three candidate repetitions. It includes common

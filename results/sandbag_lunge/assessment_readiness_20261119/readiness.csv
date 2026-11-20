@@ -1,6 +1,0 @@
-video,candidate_repetitions,usable_depth_contexts,mlp_enabled,all_depths_unverified,baseline_unchanged
-sl1.mp4,2,2,False,True,True
-sl2.mp4,5,5,False,True,True
-test.mp4,2,2,False,True,True
-sl3.mp4,1,1,False,True,True
-sl4.mp4,0,0,False,True,True

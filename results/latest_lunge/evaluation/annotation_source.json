@@ -1,0 +1,10 @@
+{
+  "source_path": "data/sandbag_lunges/manually_annotate.xlsx",
+  "source_sheet": "Sheet1",
+  "source_range": "A1:E22",
+  "source_sha256": "335e670c469e623bcc3fd51da99f0e9710fef46bb57e89a682d4d3a410dac0ae",
+  "annotator": "user",
+  "confirmed_date": "2026-10-30",
+  "extraction": "values only; no annotation values changed",
+  "rows": 21
+}

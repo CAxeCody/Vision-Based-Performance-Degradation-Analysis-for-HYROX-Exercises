@@ -1,0 +1,53 @@
+{
+  "bottoms": [
+    {
+      "candidate_id": 1,
+      "bottom_frame": 0,
+      "bottom_s": 0.0,
+      "bilateral_knee_deg": 97.5710475787276,
+      "prominence_deg": null
+    },
+    {
+      "candidate_id": 2,
+      "bottom_frame": 40,
+      "bottom_s": 1.3333333333333333,
+      "bilateral_knee_deg": 89.69513897664507,
+      "prominence_deg": 74.38195324401411
+    },
+    {
+      "candidate_id": 3,
+      "bottom_frame": 82,
+      "bottom_s": 2.7333333333333334,
+      "bilateral_knee_deg": 97.64610895061682,
+      "prominence_deg": 65.87889295930555
+    }
+  ],
+  "boundaries": [
+    {
+      "rep_id": 1,
+      "candidate_id": 2,
+      "start_frame": 33,
+      "bottom_frame": 40,
+      "extension_frame": 56,
+      "end_frame": 57,
+      "complete": 1
+    },
+    {
+      "rep_id": 2,
+      "candidate_id": 3,
+      "start_frame": 74,
+      "bottom_frame": 82,
+      "extension_frame": 100,
+      "end_frame": 101,
+      "complete": 1
+    }
+  ],
+  "exclusions": [
+    {
+      "candidate_id": 1,
+      "bottom_frame": 0,
+      "reason": "incomplete cycle: extension missing at clip edge or pose gap"
+    }
+  ],
+  "unavailable_intervals": []
+}

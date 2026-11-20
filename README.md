@@ -8,12 +8,12 @@ processing -> feature extraction -> exercise segmentation -> structured outputs.
 Jumps are planned. Learning-based refinement, ball detection, Valid/No Rep
 classification, and AQA are not implemented.
 
-An optional [lunge depth MLP and temporal assessment path](docs/LUNGE_DEPTH_MLP.md)
+An optional [lunge depth MLP and temporal assessment path](docs/SANDBAG_LUNGES.md)
 now prepares reviewed labels, trains a small model, and exports experimental depth
-and movement-time features. A [yellow/green pilot](results/latest_lunge_binary/README.md)
+and movement-time features. A [yellow/green pilot](results/latest_lunge/README.md)
 is now trained on 24 samples, including only one usable yellow; it has no red class
-and no independent yellow evaluation. Missing evidence/checkpoints produce Unverified. For a branch-aware overview of
-the team's additional Wall Ball work, see [current capabilities](docs/CURRENT_CAPABILITIES_20261119.md).
+and no independent yellow evaluation. Missing evidence/checkpoints produce Unverified.
+See the [unified lunge guide](docs/SANDBAG_LUNGES.md) for the current file map and commands.
 
 ## Setup and execution
 
