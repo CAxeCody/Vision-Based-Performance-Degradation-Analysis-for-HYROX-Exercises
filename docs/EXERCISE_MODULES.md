@@ -1,5 +1,10 @@
 # Exercise modules and future extensions
 
+Only Wall Ball is currently assigned/implemented. The other contributors' chosen
+exercises are still undecided; Lunge/Burpee names below are integration examples.
+Phase 3A's [independent baseline package](PHASE3A_DATA_AND_BASELINES.md) supplies
+data/provenance contracts but does not enable production pose refinement.
+
 ## Production data flow
 
 ```text

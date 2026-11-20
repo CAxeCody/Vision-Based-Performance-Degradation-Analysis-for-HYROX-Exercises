@@ -1,0 +1,103 @@
+video_id,run_id,rep_id,check,scope,status,evidence_frame,evidence_timestamp,source,reviewer,evidence_id,reason
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,1,squat_depth,project,Valid,38,1.2666666666666666,mlp,,,Experimental semantic MLP; class scores are not calibrated confidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,1,target_criterion,project,Unverified,,,unavailable,,,No target evidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,1,squat_depth,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,1,extension,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,1,target_contact,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,1,rule_context,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,2,squat_depth,project,Valid,93,3.1,mlp,,,Experimental semantic MLP; class scores are not calibrated confidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,2,target_criterion,project,Unverified,,,unavailable,,,No target evidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,2,squat_depth,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,2,extension,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,2,target_contact,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,2,rule_context,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,3,squat_depth,project,Valid,149,4.966666666666667,mlp,,,Experimental semantic MLP; class scores are not calibrated confidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,3,target_criterion,project,Unverified,,,unavailable,,,No target evidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,3,squat_depth,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,3,extension,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,3,target_contact,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,3,rule_context,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,4,squat_depth,project,Valid,205,6.833333333333333,mlp,,,Experimental semantic MLP; class scores are not calibrated confidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,4,target_criterion,project,Unverified,,,unavailable,,,No target evidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,4,squat_depth,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,4,extension,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,4,target_contact,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,4,rule_context,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,5,squat_depth,project,Valid,260,8.666666666666666,mlp,,,Experimental semantic MLP; class scores are not calibrated confidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,5,target_criterion,project,Unverified,,,unavailable,,,No target evidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,5,squat_depth,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,5,extension,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,5,target_contact,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,5,rule_context,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,6,squat_depth,project,Valid,313,10.433333333333334,mlp,,,Experimental semantic MLP; class scores are not calibrated confidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,6,target_criterion,project,Unverified,,,unavailable,,,No target evidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,6,squat_depth,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,6,extension,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,6,target_contact,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,6,rule_context,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,7,squat_depth,project,Valid,368,12.266666666666667,mlp,,,Experimental semantic MLP; class scores are not calibrated confidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,7,target_criterion,project,Unverified,,,unavailable,,,No target evidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,7,squat_depth,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,7,extension,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,7,target_contact,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,7,rule_context,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,8,squat_depth,project,Valid,422,14.066666666666666,mlp,,,Experimental semantic MLP; class scores are not calibrated confidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,8,target_criterion,project,Unverified,,,unavailable,,,No target evidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,8,squat_depth,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,8,extension,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,8,target_contact,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,8,rule_context,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,9,squat_depth,project,Valid,477,15.9,mlp,,,Experimental semantic MLP; class scores are not calibrated confidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,9,target_criterion,project,Unverified,,,unavailable,,,No target evidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,9,squat_depth,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,9,extension,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,9,target_contact,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,9,rule_context,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,10,squat_depth,project,Valid,531,17.7,mlp,,,Experimental semantic MLP; class scores are not calibrated confidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,10,target_criterion,project,Unverified,,,unavailable,,,No target evidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,10,squat_depth,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,10,extension,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,10,target_contact,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,10,rule_context,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,11,squat_depth,project,Valid,585,19.5,mlp,,,Experimental semantic MLP; class scores are not calibrated confidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,11,target_criterion,project,Unverified,,,unavailable,,,No target evidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,11,squat_depth,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,11,extension,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,11,target_contact,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,11,rule_context,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,12,squat_depth,project,Valid,640,21.333333333333332,mlp,,,Experimental semantic MLP; class scores are not calibrated confidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,12,target_criterion,project,Unverified,,,unavailable,,,No target evidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,12,squat_depth,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,12,extension,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,12,target_contact,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,12,rule_context,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,13,squat_depth,project,Valid,695,23.166666666666668,mlp,,,Experimental semantic MLP; class scores are not calibrated confidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,13,target_criterion,project,Unverified,,,unavailable,,,No target evidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,13,squat_depth,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,13,extension,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,13,target_contact,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,13,rule_context,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,14,squat_depth,project,Valid,748,24.933333333333334,mlp,,,Experimental semantic MLP; class scores are not calibrated confidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,14,target_criterion,project,Unverified,,,unavailable,,,No target evidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,14,squat_depth,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,14,extension,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,14,target_contact,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,14,rule_context,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,15,squat_depth,project,Valid,802,26.733333333333334,mlp,,,Experimental semantic MLP; class scores are not calibrated confidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,15,target_criterion,project,Unverified,,,unavailable,,,No target evidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,15,squat_depth,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,15,extension,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,15,target_contact,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,15,rule_context,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,16,squat_depth,project,Valid,857,28.566666666666666,mlp,,,Experimental semantic MLP; class scores are not calibrated confidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,16,target_criterion,project,Unverified,,,unavailable,,,No target evidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,16,squat_depth,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,16,extension,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,16,target_contact,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,16,rule_context,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,17,squat_depth,project,Valid,912,30.4,mlp,,,Experimental semantic MLP; class scores are not calibrated confidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,17,target_criterion,project,Unverified,,,unavailable,,,No target evidence
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,17,squat_depth,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,17,extension,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,17,target_contact,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable
+1124d527a0f4ac0f,20261118T215014Z-eba83f22,17,rule_context,strict,Unverified,,,unavailable,,,Strict rule evidence unavailable

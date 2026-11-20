@@ -1,0 +1,10 @@
+{
+  "excluded_ids_absent": true,
+  "added17_human_confirmed": true,
+  "old_rows_unchanged": true,
+  "checkpoint_reloads_identical": true,
+  "smoke_loss_decreased": true,
+  "protected_files_unchanged": true,
+  "source_split_disjoint": true,
+  "normalization_train_only": true
+}

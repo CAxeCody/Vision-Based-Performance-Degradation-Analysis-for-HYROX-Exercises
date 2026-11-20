@@ -1,0 +1,46 @@
+{
+  "version": "wall_ball_assessment_v1.1",
+  "assessment_id": "20261118T215017Z-3d85a161",
+  "video_sha256": "1124d527a0f4ac0fe8734f3383d17393187f197745a1e220f074bb1bd79ce2fc",
+  "run_id": "20261118T215014Z-eba83f22",
+  "raw_cache_path": "outputs/pose_cache/pose-1c7dd20c010282ec05c6511733ba9da546ec9b88d8b96c616f0d897cde4007a1.npz",
+  "raw_cache_sha256": "58e22a2bb9aafbc40eeba250a3cf0e11e4770bde20898a2de51af23c234387c3",
+  "policy": "project",
+  "ball_policy": "height_and_return",
+  "view_reviewed": true,
+  "depth_semantics": {
+    "red": "insufficient_depth",
+    "yellow": "acceptable_borderline_depth",
+    "green": "sufficient_depth_with_margin",
+    "Unverified": "insufficient_evidence"
+  },
+  "inputs": {
+    "checkpoint": {
+      "path": "outputs/models/depth_semantic_v3/semantic_mlp_seed5810_final.pt",
+      "sha256": "2afe88f7101e87c03d071c03be7ec5fc61135413d6de50a6205f17e3b9428394"
+    }
+  },
+  "segmentation_changed": false,
+  "shared_schema_changed": false,
+  "depth_decision_policy": {
+    "name": "red_yellow_boundary_v1",
+    "red_yellow_margin": 0.03,
+    "calibration": "User-reviewed WB259838 frame366 (12.20s); not independent evaluation"
+  },
+  "project_conditions": [
+    "squat_depth",
+    "target_criterion"
+  ],
+  "strict_conditions": [
+    "squat_depth",
+    "extension",
+    "target_contact",
+    "rule_context"
+  ],
+  "limitation": "Experimental MLP and image proxies; project Valid is not strict competition certification. Scores are uncalibrated.",
+  "source_sha256": {
+    "run_wall_ball_assessment.py": "d9b8b71595a9232e1ececed4b62d3be3716ebb7a6d938aa29e9d7fb0fcac517a",
+    "wall_ball_depth.py": "b95d128790fc71233260792d9f19bacf6aa08afd58ac63a7a5bea8cd51002d85",
+    "wall_ball_assessment.py": "97c6e11221be110b8fadf4d4666c36df05ae4b312131fe29067d4239531afe72"
+  }
+}
