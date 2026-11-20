@@ -27,7 +27,6 @@
   ],
   "file_hashes": {
     "current_depth_model.json": "267c30ad5bb27cb269400a2b18dd0c26f33f52d153efe5af0aba7d20fc87a7a7",
-    "README.md": "666256a0f40161c015ab5df8623720ebf5ca3f714a776611f6fe352190a58205",
     "evaluation/annotation_source.json": "78a72b25576fca1d4b10fff15710779ce6514668b0fdd45c3a33dfbbd4c61cd1",
     "evaluation/evaluation.json": "3268e54fe2f42b2087dccfecc95a07603f8e96293ea2e6263ba38a5ecdfa4a6d",
     "evaluation/event_comparison.csv": "32f74cd0c60f092a4350bdd62abac6ff226921432b28d31f6daffc93c7004139",
@@ -36,27 +35,27 @@
     "evaluation/manual_annotations.csv": "69355d7772bc993a4a0a3bbdd0bdfb7f8213073056ae20bcac697a287febf912",
     "evaluation/per_video.csv": "7a2e02c0ce4f52ead96ec1643c1540d286c83c1addd8d6c91b83e9be82b45c0e",
     "evaluation/plot_timeline.py": "00e0b958c2079cdae477caac36a4fa1823d562012263758c5decb738f1759c09",
-    "evaluation/README.md": "dae1ebaf5a3d0f9b7b7657b24d1d812bfbafdb0fa7fbd63f0c468b6061a8126d",
-    "evaluation/run_index.json": "67d1194aa8b4d9dccb55613289e5401d6dd32001117832ba159333c1de4df68d",
-    "evaluation/tolerance_sensitivity.csv": "94e6dfe6fd68c9da1da475a67c1f78b020f65b91f4188f54368cfa67e5fe4d69",
     "evaluation/pose_review/sl10_frame582.jpg": "32d6585a62b1c08a2edfc3553f433af59e9a7907025364f96d437deb37c8e4fd",
     "evaluation/pose_review/sl10_frame672.jpg": "3a26ac816735853768816c0a5cb98307765b88b878ad9bc08a21b33c7877d140",
     "evaluation/pose_review/sl6_frame33.jpg": "1a76c5cb16161d14d05677c44e3a01c8faba3da8c6f0ede1792f43d8dfce3312",
-    "example/annotated.mp4": "829886b936d5d4e00fba290bed6887c1e7aa2842e721d832f980312486fd14c2",
+    "evaluation/README.md": "dae1ebaf5a3d0f9b7b7657b24d1d812bfbafdb0fa7fbd63f0c468b6061a8126d",
+    "evaluation/run_index.json": "67d1194aa8b4d9dccb55613289e5401d6dd32001117832ba159333c1de4df68d",
+    "evaluation/tolerance_sensitivity.csv": "94e6dfe6fd68c9da1da475a67c1f78b020f65b91f4188f54368cfa67e5fe4d69",
+    "example/annotated.mp4": "865244d1c402d253a890855db75add1ca4a347d823099aa1a8f22e28b921cef6",
     "example/events.json": "4a32577228b4b2a4c005ca1d294f61666db8d0b63c3718149ae9817212e7e3e0",
-    "example/frames.csv": "37b798726192a4c37b52aa23c50f9f39898d78cf0cbf04fb5788519ac3b84846",
-    "example/lunge_assessment_manifest.json": "d6f4ac54fdb74648aa180fd4215397dbe85160213ef162cdfb8098e8ceb0b259",
-    "example/lunge_depth_assessment.csv": "87d97ec526a1970ac52cc1382c4acf8bf4a87792c730b647e9e838a911dcc7ee",
+    "example/frames.csv": "4b432b7f91989cb1a8b4b2f3915d58328a3d55fc443ad50367110491856718b3",
+    "example/lunge_assessment_manifest.json": "57574711dc7a6519ce587fc1a7a91cceb1605961ceef2f52fee12188e1c00e8d",
+    "example/lunge_depth_assessment.csv": "c2f2eb09f38a420eed95b4ee35b647b96c2c1c7b871ef88a7b92b47f858c60f9",
     "example/lunge_depth_proxies.csv": "3d28408e0991264c3e31090c6853af3f33181a7045144d736f99cdcfa86023b8",
-    "example/lunge_temporal_features.csv": "cbb5a8c2d3198c50069baae1d0743754b1c1ef12acf5da6586ffa1d99ae4fc57",
+    "example/lunge_temporal_features.csv": "6f733c193fb6a4338602297ce2508cb57abdfd7eef1f3f0093eb4883a991d8bc",
     "example/lunge_temporal_summary.json": "84820d497305107652af19afb2f47fd53aff62f728574fde5955e12702e9df21",
-    "example/manifest.json": "b791541b616de42899e404362bc0f215fb06ba52703e7b5e917d298cc5c34621",
-    "example/preview.png": "6c4f19b0e3079a22c7d94f0d2f7ac7b775a8dd19bb76f215588bcb71b1386700",
+    "example/manifest.json": "9bf03c7c5661644ae30943b3c37349796a86e4e8fc34058c08b1a677844800b4",
+    "example/preview.png": "8ea271953d84a7fa0e4d08106bc3d6b951f7e704a064d472b4f9bb87afbca492",
     "example/reliability.json": "cca2467318aa625694e3f9ef380b5e351a8e3325385a726bc648b4001fde721b",
-    "example/render_manifest.json": "a8dd0d982a07a3786b089facadcc5ca55bc4e68bb8cae0ba5f65f20097d5d29f",
-    "example/repetitions.csv": "7df8c1acc24ec22a0b43e95a2696106d1835670b12c9e17fb5a1d42da11efc5b",
-    "example/sandbag_lunge_frames.csv": "a01dae791fe0d7cadc4850a749a24d95f3805c6eab0675d4550dc2cfcaa7d91f",
-    "example/sandbag_lunge_repetitions.csv": "adf8f6dcd0debfc1413923e249f6fb37475b87cbab8dea2ee713f7841e158d70",
+    "example/render_manifest.json": "f841e0116ee8277f67b37a4913ca3b92bb0bc93650ab633ac9d9a6dc73c187ed",
+    "example/repetitions.csv": "ff1f5a48e701be2dece15824832142669aae35a37108fc4b52103ed6b2f56f11",
+    "example/sandbag_lunge_frames.csv": "dfe6f0c059864156d28dbe0d78d1619a7acbf8a36a526dcd3fa909fc1fcbc0b8",
+    "example/sandbag_lunge_repetitions.csv": "34cc6705684e215632a94f5a441f8703bcf6d6149e5eb3fb04cbb92c346a2b87",
     "model/annotation_source.json": "d929d8dae55fa14e9e05dfcbfcf82f8e274ba4d4a9e65fcf3271e665e8364ef8",
     "model/excluded_samples.csv": "d6815b8b474ecb25ff65073a247ac2fc691df4f8980d3e84c731c3897daf16b8",
     "model/labeled_dataset.csv": "7ee069ce6b0d680174971d539eb9cf42586057fe54a5d4bd9ecabb83c9428f85",
@@ -69,7 +68,8 @@
     "model/split_and_review_plan.json": "1acc8554d9b59e1617b8d4bc562f6e8673aa246f33fca3122c285955c2e30adb",
     "model/training_and_confusion.png": "cc26cf6f49dbb4c5d1c61f56517256678ccce33f8d4628dfc56b6ce109aff84b",
     "model/training_history.csv": "0546ac39575dd4eac270e6bb5337bf0db7b0d16cf0704261fa13bfb0548f6f46",
-    "model/training_manifest.json": "85e0ba77aebc32fcfc692d43fb8fa40d63e71f5cab86c589beb84eedad1bd663"
+    "model/training_manifest.json": "85e0ba77aebc32fcfc692d43fb8fa40d63e71f5cab86c589beb84eedad1bd663",
+    "README.md": "f61ab5e303bbe5fc1927728fef6ced44988ab93427eac6085675a176178d202e"
   },
   "cleanup": {
     "date": "2026-11-20",
@@ -89,5 +89,15 @@
     ],
     "model_and_data_changed": false,
     "frozen_execution_paths": "Historical manifests preserve original execution paths; live commands use new paths"
+  },
+  "overlay_update": {
+    "source": "origin/main@76781fc:src/hyrox/exercises/wall_ball_overlay.py",
+    "shared_components": [
+      "ScorePanel",
+      "draw_skeleton",
+      "scoreboard",
+      "validate_rows"
+    ],
+    "lunge_model_changed": false
   }
 }

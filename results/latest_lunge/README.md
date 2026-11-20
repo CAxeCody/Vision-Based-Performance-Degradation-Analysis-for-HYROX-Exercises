@@ -56,3 +56,6 @@ entry points are the relative paths and commands here.
 
 Only use `--view-reviewed` after checking target-person alignment and suitability
 of the view. See [the unified lunge guide](../../docs/SANDBAG_LUNGES.md) for every file.
+
+
+Video display reuses Tianyue's `wall_ball_overlay` ScorePanel, skeleton and bottom-frame counter. The panel is configured for lunge depth; Wall Ball defaults are preserved. Install `requirements-visualization.txt` for Pillow. Lunge features/checkpoints remain exercise-specific; red is not trained.

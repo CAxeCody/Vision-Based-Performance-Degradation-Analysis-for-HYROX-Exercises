@@ -2,8 +2,17 @@
   "video_sha256": "3f55c5b53c0b1a5b9e385453e623cf741020d9e68754ea276495407a6b689b73",
   "cache_sha256": "fda76090927c7b95b8e14606a07db3542eb07ea9e377f16f1400e21f94eb4df5",
   "frame_count": 111,
-  "output_sha256": "829886b936d5d4e00fba290bed6887c1e7aa2842e721d832f980312486fd14c2",
+  "output_sha256": "865244d1c402d253a890855db75add1ca4a347d823099aa1a8f22e28b921cef6",
   "audio": "not preserved",
   "codec": "mp4v",
+  "display_module": "hyrox.exercises.wall_ball_overlay",
+  "count_event": "Once per accepted rep at bottom_frame; offline finalized depth labels",
+  "final_counts": {
+    "green": 2,
+    "yellow": 0,
+    "red": 0,
+    "Unverified": 0
+  },
+  "counts_are_full_valid_reps": false,
   "limitation": "Experimental depth label only; no fatigue or full-validity decision"
 }
