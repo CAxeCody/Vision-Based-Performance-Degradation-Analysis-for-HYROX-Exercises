@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "exercise": "sandbag_lunge",
+  "checkpoint": "model/lunge_depth_mlp.json",
+  "checkpoint_sha256": "f6712a3b0aa5568ca7e20b139d453a8c4ed2e9af40adf44defe45ea29f266469",
+  "classes": [
+    "yellow",
+    "green"
+  ],
+  "architecture": [
+    6,
+    8,
+    4,
+    2
+  ],
+  "seed": 5810,
+  "red_class_trained": false,
+  "dataset": "model/labeled_dataset.csv",
+  "metrics": "model/metrics.json",
+  "limitation": "Pilot with only one yellow training sample; green-only holdouts; no red detection"
+}

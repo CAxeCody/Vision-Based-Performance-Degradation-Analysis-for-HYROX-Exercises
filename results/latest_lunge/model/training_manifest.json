@@ -1,0 +1,19 @@
+{
+  "checkpoint_sha256": "f6712a3b0aa5568ca7e20b139d453a8c4ed2e9af40adf44defe45ea29f266469",
+  "dataset_sha256": "583ec57d4d614c2cfdbd5cf576151c7f462f2308d53f38dc7dac4088488d48ba",
+  "seed": 5810,
+  "epochs": 400,
+  "excluded": 37,
+  "normalization_fit": "training_only",
+  "class_order": [
+    "yellow",
+    "green"
+  ],
+  "red_class_trained": false,
+  "code_sha256": {
+    "train_lunge_depth_mlp.py": "2435764364dd803704d496b923653b7296c013c519316dced79b8916ab174c9a",
+    "semantic_mlp.py": "f8d3f638c7915a9b265bb9d7d5c24c251f7a243778c762ae262bccdf52fa6e64",
+    "sandbag_lunge_depth.py": "10069134289be61024508988f2cf37013edbfa215bb8a7ca0858a0132696ccc9"
+  },
+  "warning": "No subject-disjoint claim if subject IDs are missing. Split source groups must link all views/edits of one recording."
+}

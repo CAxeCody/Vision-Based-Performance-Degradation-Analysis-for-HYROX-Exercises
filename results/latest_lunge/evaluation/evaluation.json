@@ -1,0 +1,179 @@
+{
+  "tolerance_s": 0.25,
+  "matching": "maximum cardinality then minimum total absolute timing error; one-to-one",
+  "eligibility": "manual complete=yes only; all accepted detector reps evaluated; partials not counted as references",
+  "timing": "seconds; signed error = prediction minus manual; MAE only among matched pairs",
+  "scope": "five development clips; approximate user-annotated bottom times; not held-out or full-boundary validation",
+  "annotation_path": "annotations\\sandbag_lunge_bottoms.csv",
+  "annotation_sha256": "69355d7772bc993a4a0a3bbdd0bdfb7f8213073056ae20bcac697a287febf912",
+  "run_index_path": "outputs\\lunge_review\\baseline_summary.json",
+  "run_index_sha256": "67d1194aa8b4d9dccb55613289e5401d6dd32001117832ba159333c1de4df68d",
+  "evaluator_sha256": "e5147568997d50417b0c1c21f069a6e9c80c5b47700cd7925ff51c1978176ee9",
+  "matching_code_sha256": "6d5882b50299a465c208a56c507bd5eac45b61725a7f70ddeda9a978b87c4bf2",
+  "partial_count": 3,
+  "overall": {
+    "reference_count": 18,
+    "predicted_count": 10,
+    "true_positive": 10,
+    "false_positive": 0,
+    "false_negative": 8,
+    "count_error": -8,
+    "precision": 1.0,
+    "recall": 0.5555555555555556,
+    "f1": 0.7142857142857143,
+    "matched_mae_s": 0.06666666666666667,
+    "matched_max_error_s": 0.15000000000000036
+  },
+  "sources": [
+    {
+      "video": "sl1.mp4",
+      "run_directory": "outputs\\runs\\3f55c5b53c0b1a5b\\20261029T215405Z-aee66f27",
+      "run_id": "20261029T215405Z-aee66f27",
+      "source_video_sha256": "3f55c5b53c0b1a5b9e385453e623cf741020d9e68754ea276495407a6b689b73",
+      "local_video_hash_verified": true,
+      "fps": 30.0,
+      "frames": 111,
+      "detector_version": "bilateral_knee_v1",
+      "source_sha256": {
+        "__init__.py": "3198c03fe7d6793a14afb5581ab4c799f206b2a2d304744da26b06039ab8ff15",
+        "contracts.py": "529266cdf400e70dccd39bb9bb6a18b6fd50945c64892fbcd6b8c4bd870fb47d",
+        "exercises\\__init__.py": "5033caeea8792645dcc3f18ae6df6608a0044da1f9dccc786f8852eadc3398fa",
+        "exercises\\sandbag_lunge.py": "3a99fc00b7f8a66e63e754341ff19bdbbdc67a3796110eca8534014fffe90530",
+        "exercises\\wall_ball.py": "1762191fcc4c25809e5fd3fef110da603409307d013b02d22c7fdd6bb26913b9",
+        "exports.py": "2b3ae95da7afdab8a20b7958003f0d2d003b6d46ea8669de35a9f0dfe6f605c0",
+        "features.py": "3f828861eb6148fa9f4480f6dfceaac8fc8bf0335c98ab38c0c224420d8779f4",
+        "geometry.py": "008b2254e7cedcff920c791bacac1e9137ce048362815b487e43a9b6a8f46916",
+        "pipeline.py": "05eb5baf6eb030a024c4a80d2cb431410a2b19fb6f2cf4ff43de6043740de0b9",
+        "pose.py": "f881d56749d30763602403a0039318217e99662c857fd3d646a9a066c052c026",
+        "schemas.py": "b0d8b95602d5f798ada0ab773a69b7fe3aa2ebb2f9702a32d15f5346be0da1e0",
+        "signals.py": "1cc7010886beb8549feb2b5d633785b67258c1e9b1f78ca43d18ec73f3a76d26"
+      },
+      "input_file_sha256": {
+        "manifest.json": "da072765cca30d5f0c50b0f2294ada7b7106fc8cf05c52d3cc69bad18c400342",
+        "events.json": "4a32577228b4b2a4c005ca1d294f61666db8d0b63c3718149ae9817212e7e3e0",
+        "repetitions.csv": "35abd65d1043eab55bc949d146c9b4135fac2698990f168d0a945181358aa3a9",
+        "sandbag_lunge_frames.csv": "677b74deab2b0e3b4b6ffec744d41dcc236e21df1001d35f1d05396a8df538ce"
+      }
+    },
+    {
+      "video": "sl2.mp4",
+      "run_directory": "outputs\\runs\\0efee2c4858cfa49\\20261029T215406Z-08691b51",
+      "run_id": "20261029T215406Z-08691b51",
+      "source_video_sha256": "0efee2c4858cfa4965d0eef16710a3e0edc3c728e6a2a77a26fa7c6498321a87",
+      "local_video_hash_verified": true,
+      "fps": 30.0,
+      "frames": 292,
+      "detector_version": "bilateral_knee_v1",
+      "source_sha256": {
+        "__init__.py": "3198c03fe7d6793a14afb5581ab4c799f206b2a2d304744da26b06039ab8ff15",
+        "contracts.py": "529266cdf400e70dccd39bb9bb6a18b6fd50945c64892fbcd6b8c4bd870fb47d",
+        "exercises\\__init__.py": "5033caeea8792645dcc3f18ae6df6608a0044da1f9dccc786f8852eadc3398fa",
+        "exercises\\sandbag_lunge.py": "3a99fc00b7f8a66e63e754341ff19bdbbdc67a3796110eca8534014fffe90530",
+        "exercises\\wall_ball.py": "1762191fcc4c25809e5fd3fef110da603409307d013b02d22c7fdd6bb26913b9",
+        "exports.py": "2b3ae95da7afdab8a20b7958003f0d2d003b6d46ea8669de35a9f0dfe6f605c0",
+        "features.py": "3f828861eb6148fa9f4480f6dfceaac8fc8bf0335c98ab38c0c224420d8779f4",
+        "geometry.py": "008b2254e7cedcff920c791bacac1e9137ce048362815b487e43a9b6a8f46916",
+        "pipeline.py": "05eb5baf6eb030a024c4a80d2cb431410a2b19fb6f2cf4ff43de6043740de0b9",
+        "pose.py": "f881d56749d30763602403a0039318217e99662c857fd3d646a9a066c052c026",
+        "schemas.py": "b0d8b95602d5f798ada0ab773a69b7fe3aa2ebb2f9702a32d15f5346be0da1e0",
+        "signals.py": "1cc7010886beb8549feb2b5d633785b67258c1e9b1f78ca43d18ec73f3a76d26"
+      },
+      "input_file_sha256": {
+        "manifest.json": "b6f96d2f87f0502e91eac531dc030312b50eb237bf8f74f4033ae85a31b6eb01",
+        "events.json": "ade5adc350f3e86ff7594b69fbcf7921a922200dedc05f8fae6b4b0ac7fbe865",
+        "repetitions.csv": "bad9072f6e786f533d199453d40cdd826ce63fba3632600b865ee1a3d62aac4e",
+        "sandbag_lunge_frames.csv": "0e89d8c127eaac6cd2cf208186ea356a61fb65ff54494dbc39779a2d76f5764c"
+      }
+    },
+    {
+      "video": "sl3.mp4",
+      "run_directory": "outputs\\runs\\ffc2f7fc6c2def3d\\20261029T215407Z-408edf16",
+      "run_id": "20261029T215407Z-408edf16",
+      "source_video_sha256": "ffc2f7fc6c2def3db0ace111de18503014773ccb8186806f3e3c076d20a086f8",
+      "local_video_hash_verified": true,
+      "fps": 30.0,
+      "frames": 315,
+      "detector_version": "bilateral_knee_v1",
+      "source_sha256": {
+        "__init__.py": "3198c03fe7d6793a14afb5581ab4c799f206b2a2d304744da26b06039ab8ff15",
+        "contracts.py": "529266cdf400e70dccd39bb9bb6a18b6fd50945c64892fbcd6b8c4bd870fb47d",
+        "exercises\\__init__.py": "5033caeea8792645dcc3f18ae6df6608a0044da1f9dccc786f8852eadc3398fa",
+        "exercises\\sandbag_lunge.py": "3a99fc00b7f8a66e63e754341ff19bdbbdc67a3796110eca8534014fffe90530",
+        "exercises\\wall_ball.py": "1762191fcc4c25809e5fd3fef110da603409307d013b02d22c7fdd6bb26913b9",
+        "exports.py": "2b3ae95da7afdab8a20b7958003f0d2d003b6d46ea8669de35a9f0dfe6f605c0",
+        "features.py": "3f828861eb6148fa9f4480f6dfceaac8fc8bf0335c98ab38c0c224420d8779f4",
+        "geometry.py": "008b2254e7cedcff920c791bacac1e9137ce048362815b487e43a9b6a8f46916",
+        "pipeline.py": "05eb5baf6eb030a024c4a80d2cb431410a2b19fb6f2cf4ff43de6043740de0b9",
+        "pose.py": "f881d56749d30763602403a0039318217e99662c857fd3d646a9a066c052c026",
+        "schemas.py": "b0d8b95602d5f798ada0ab773a69b7fe3aa2ebb2f9702a32d15f5346be0da1e0",
+        "signals.py": "1cc7010886beb8549feb2b5d633785b67258c1e9b1f78ca43d18ec73f3a76d26"
+      },
+      "input_file_sha256": {
+        "manifest.json": "db88c492b0275a36c763f947ba88de6d62c7dbff3a92c9f3a20a7cd29e0627ad",
+        "events.json": "a53dcb1a28fdc7cb09b95707ce621c6ee71eeab79ee532e218145a0f612bffb6",
+        "repetitions.csv": "4b99a7f4a0a55c2948fcfdc107064d32d89d1688ff4905029ec23f7e1cf95bc0",
+        "sandbag_lunge_frames.csv": "366ae6cb98d7a317c9b02b04b966f2efb6e923551596b2ae1c1f4fe443589a84"
+      }
+    },
+    {
+      "video": "sl4.mp4",
+      "run_directory": "outputs\\runs\\c3acd088ae9cc30f\\20261029T215409Z-09b32fdc",
+      "run_id": "20261029T215409Z-09b32fdc",
+      "source_video_sha256": "c3acd088ae9cc30fda68bb35a811cefba44fa59d1d14536dc7d136107a4c8864",
+      "local_video_hash_verified": true,
+      "fps": 30.0,
+      "frames": 397,
+      "detector_version": "bilateral_knee_v1",
+      "source_sha256": {
+        "__init__.py": "3198c03fe7d6793a14afb5581ab4c799f206b2a2d304744da26b06039ab8ff15",
+        "contracts.py": "529266cdf400e70dccd39bb9bb6a18b6fd50945c64892fbcd6b8c4bd870fb47d",
+        "exercises\\__init__.py": "5033caeea8792645dcc3f18ae6df6608a0044da1f9dccc786f8852eadc3398fa",
+        "exercises\\sandbag_lunge.py": "3a99fc00b7f8a66e63e754341ff19bdbbdc67a3796110eca8534014fffe90530",
+        "exercises\\wall_ball.py": "1762191fcc4c25809e5fd3fef110da603409307d013b02d22c7fdd6bb26913b9",
+        "exports.py": "2b3ae95da7afdab8a20b7958003f0d2d003b6d46ea8669de35a9f0dfe6f605c0",
+        "features.py": "3f828861eb6148fa9f4480f6dfceaac8fc8bf0335c98ab38c0c224420d8779f4",
+        "geometry.py": "008b2254e7cedcff920c791bacac1e9137ce048362815b487e43a9b6a8f46916",
+        "pipeline.py": "05eb5baf6eb030a024c4a80d2cb431410a2b19fb6f2cf4ff43de6043740de0b9",
+        "pose.py": "f881d56749d30763602403a0039318217e99662c857fd3d646a9a066c052c026",
+        "schemas.py": "b0d8b95602d5f798ada0ab773a69b7fe3aa2ebb2f9702a32d15f5346be0da1e0",
+        "signals.py": "1cc7010886beb8549feb2b5d633785b67258c1e9b1f78ca43d18ec73f3a76d26"
+      },
+      "input_file_sha256": {
+        "manifest.json": "1c90e15056e6a69c55a13bc8076d1d2f7523a2907b02f12fc3a02269f9776e67",
+        "events.json": "5ddc2083d4087a859aae35702de11db7cfdc93b66a92f827798bfc519515655d",
+        "repetitions.csv": "8dd7eb36a72b726aba54869f70b9503d4072553ce1d654a8ce5996603850ffc2",
+        "sandbag_lunge_frames.csv": "0fce433b2ffdcc1cf3845a4081fca37ee133ed3110078a1469d68c4eda50bfe5"
+      }
+    },
+    {
+      "video": "test.mp4",
+      "run_directory": "outputs\\runs\\696ed5cb190d2f4f\\20261029T215410Z-91d09245",
+      "run_id": "20261029T215410Z-91d09245",
+      "source_video_sha256": "696ed5cb190d2f4fdf403e7dbd7b64afb880073b2a6fbfe717ee40e0b3314877",
+      "local_video_hash_verified": true,
+      "fps": 30.0,
+      "frames": 189,
+      "detector_version": "bilateral_knee_v1",
+      "source_sha256": {
+        "__init__.py": "3198c03fe7d6793a14afb5581ab4c799f206b2a2d304744da26b06039ab8ff15",
+        "contracts.py": "529266cdf400e70dccd39bb9bb6a18b6fd50945c64892fbcd6b8c4bd870fb47d",
+        "exercises\\__init__.py": "5033caeea8792645dcc3f18ae6df6608a0044da1f9dccc786f8852eadc3398fa",
+        "exercises\\sandbag_lunge.py": "3a99fc00b7f8a66e63e754341ff19bdbbdc67a3796110eca8534014fffe90530",
+        "exercises\\wall_ball.py": "1762191fcc4c25809e5fd3fef110da603409307d013b02d22c7fdd6bb26913b9",
+        "exports.py": "2b3ae95da7afdab8a20b7958003f0d2d003b6d46ea8669de35a9f0dfe6f605c0",
+        "features.py": "3f828861eb6148fa9f4480f6dfceaac8fc8bf0335c98ab38c0c224420d8779f4",
+        "geometry.py": "008b2254e7cedcff920c791bacac1e9137ce048362815b487e43a9b6a8f46916",
+        "pipeline.py": "05eb5baf6eb030a024c4a80d2cb431410a2b19fb6f2cf4ff43de6043740de0b9",
+        "pose.py": "f881d56749d30763602403a0039318217e99662c857fd3d646a9a066c052c026",
+        "schemas.py": "b0d8b95602d5f798ada0ab773a69b7fe3aa2ebb2f9702a32d15f5346be0da1e0",
+        "signals.py": "1cc7010886beb8549feb2b5d633785b67258c1e9b1f78ca43d18ec73f3a76d26"
+      },
+      "input_file_sha256": {
+        "manifest.json": "cfb64c38bc23318ac599d04399318a72750d38f26bf27452ae76ee4fae95bbf4",
+        "events.json": "bae27ea85d13452a49400245664a6a2ffae1be07e6c5da34f0325fc4ae3b6202",
+        "repetitions.csv": "084e239278df06f535596689405bcdb88f4ee05f503cfbd4789c6c997ed123ff",
+        "sandbag_lunge_frames.csv": "03d77a2e7995c5993edd5d10135341ae1663cf7e540dbfabc71b7bb543228445"
+      }
+    }
+  ]
+}

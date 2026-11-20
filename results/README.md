@@ -1,4 +1,8 @@
-# Curated production results
+# Curated results
+
+- [Latest Sandbag Lunge snapshot](latest_lunge/README.md): model, example video,
+  training evidence and detection evaluation in one directory.
+- `wall_ball/`: the retained original Wall Ball baseline result described below.
 
 Start with [the latest Wall Ball snapshot](latest_wall_ball/README.md). It contains
 one current model and one latest rendered example. Older records below were

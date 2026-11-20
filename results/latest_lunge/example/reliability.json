@@ -1,0 +1,8 @@
+{
+  "pose_detected_fraction": 1.0,
+  "selected_side": "left",
+  "knee_observed_fraction": 1.0,
+  "hip_observed_fraction": 1.0,
+  "knee_interpolated_frames": 0,
+  "knee_unfilled_frames": 0
+}

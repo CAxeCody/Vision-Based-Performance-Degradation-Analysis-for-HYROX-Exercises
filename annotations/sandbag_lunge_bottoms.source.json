@@ -1,0 +1,15 @@
+{
+  "path": "D:\\UPenn\\GRASP\\CIS5810\\Final_Project\\Vision-Based-Performance-Degradation-Analysis-for-HYROX-Exercises\\data\\sandbag_lunges\\manually_annotate.xlsx",
+  "sha256": "698cddd54c4fe7703acdffda86f472a11d4fa734d16e68dafee4cd517681b4f8",
+  "sheet": "Sheet1",
+  "range": "A1:F67",
+  "rows": 66,
+  "extraction": "Current 66-row snapshot; timing/complete/note columns only. Quality labels preserved in source workbook and results/latest_lunge/model/manual_annotations.csv",
+  "columns": [
+    "video",
+    "manual_rep_id",
+    "bottom_s",
+    "complete",
+    "note"
+  ]
+}

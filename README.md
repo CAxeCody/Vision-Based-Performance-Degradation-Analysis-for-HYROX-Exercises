@@ -66,6 +66,13 @@ and 1 red labels.
 Older display renders are archived locally; the regular video output folder keeps
 only the latest English-panel-and-skeleton render for this clip.
 
+An optional [lunge depth MLP and temporal assessment path](docs/SANDBAG_LUNGES.md)
+now prepares reviewed labels, trains a small model, and exports experimental depth
+and movement-time features. A [yellow/green pilot](results/latest_lunge/README.md)
+is now trained on 24 samples, including only one usable yellow; it has no red class
+and no independent yellow evaluation. Missing evidence/checkpoints produce Unverified.
+See the [unified lunge guide](docs/SANDBAG_LUNGES.md) for the current file map and commands.
+
 ## Setup and execution
 
 Use Python 3.10 or 3.11. The existing Wall Ball environment is `.venv-phase1`.
