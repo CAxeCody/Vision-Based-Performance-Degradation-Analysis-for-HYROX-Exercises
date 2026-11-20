@@ -135,3 +135,6 @@ MLP 不补回漏检动作，也不判断整体比赛有效性或生理疲劳。
 
 清理与目录调整备份位于仓库外 `../.cleanup_backups/`。
 代码与文档使用 Codex 辅助编写；新数据的质量标签仍需人工判断。
+
+
+Video display reuses Tianyue's `wall_ball_overlay` ScorePanel, skeleton and bottom-frame counter. The panel is configured for lunge depth; Wall Ball defaults are preserved. Install `requirements-visualization.txt` for Pillow. Lunge features/checkpoints remain exercise-specific; red is not trained.

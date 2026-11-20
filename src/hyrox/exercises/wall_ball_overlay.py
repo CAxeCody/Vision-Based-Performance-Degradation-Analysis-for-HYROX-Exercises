@@ -88,7 +88,10 @@ def clock_text(seconds):
 
 class ScorePanel:
     """TrueType, supersampled text and translucent panel; video dimensions unchanged."""
-    def __init__(self,width,height,font=None):
+    def __init__(self,width,height,font=None,*,title="WALL BALL",subtitle="SQUAT DEPTH",
+                 labels=None,footer="Depth only - ball / target checked separately"):
+        self.title,self.subtitle,self.footer=title,subtitle,footer
+        self.labels=DISPLAY_LABELS if labels is None else labels
         from PIL import ImageFont
         candidates = [Path(font)] if font else [Path('C:/Windows/Fonts/arial.ttf'),
             Path('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'),
@@ -115,8 +118,8 @@ class ScorePanel:
         box((4,5,360,374),(0,0,0,95),18)
         box((0,0,356,369),(15,23,42,235),18,(75,89,112,230))
         box((18,20,24,36),'#38bdf8',3)
-        text(34,19,'WALL BALL',17)
-        text(34,43,'SQUAT DEPTH',11,'#a8b9cf')
+        text(34,19,self.title,17)
+        text(34,43,self.subtitle,11,'#a8b9cf')
         text(20,73,'TIME',12,'#a8b9cf');text(191,73,'REP',12,'#a8b9cf')
         text(20,94,clock_text(timestamp),29)
         rep=f"{state['rep_id']:02d}" if state['rep_id'] is not None else '--'
@@ -127,15 +130,15 @@ class ScorePanel:
             x=20+i*108
             box((x,157,x+100,239),(28,40,60,245),10)
             box((x+11,169,x+16,181),COLORS[color],2)
-            words=DISPLAY_LABELS[color].upper().split()
+            words=self.labels[color].upper().split()
             text(x+24,165,words[0],10,COLORS[color])
             if len(words)>1:text(x+24,178,words[1],10,COLORS[color])
             text(x+12,201,f"{state['counts'][color]:02d}",32,COLORS[color])
         color=state['color'];tint=COLORS[color]
         text(20,253,'CURRENT DEPTH',11,'#a8b9cf')
-        box((20,276,27,289),tint,3);text(36,274,DISPLAY_LABELS[color],17,tint)
+        box((20,276,27,289),tint,3);text(36,274,self.labels[color],17,tint)
         text(20,309,f"Counted {state['counted']:02d} / {state['total']:02d}     Unverified {state['counts']['Unverified']:02d}",13)
-        text(20,337,'Depth only - ball / target checked separately',10,'#a8b9cf')
+        text(20,337,self.footer,10,'#a8b9cf')
         box((20,358,336,361),(55,68,88,230),1)
         progress=max(0,min(1,timestamp/duration)) if duration>0 else 0
         if progress:box((20,358,20+316*progress,361),'#38bdf8',1)

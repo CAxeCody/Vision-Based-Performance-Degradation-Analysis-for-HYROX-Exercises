@@ -1,13 +1,13 @@
 {
   "version": "sandbag_lunge_assessment_v1",
   "feature_version": "lunge_projected_knee_gap_v1",
-  "run_id": "20261119T184740Z-dbb0757a",
+  "run_id": "20261120T232456Z-2811ffdc",
   "video_id": "3f55c5b53c0b1a5b",
   "video_sha256": "3f55c5b53c0b1a5b9e385453e623cf741020d9e68754ea276495407a6b689b73",
   "raw_cache_path": "D:\\UPenn\\GRASP\\CIS5810\\Final_Project\\Vision-Based-Performance-Degradation-Analysis-for-HYROX-Exercises\\outputs\\pose_cache\\pose-59aabe9d9491abc9b01053c34909fb8f57b2b5443b84778d348d254efc20461b.npz",
   "raw_cache_sha256": "fda76090927c7b95b8e14606a07db3542eb07ea9e377f16f1400e21f94eb4df5",
   "checkpoint": {
-    "path": "D:\\UPenn\\GRASP\\CIS5810\\Final_Project\\Vision-Based-Performance-Degradation-Analysis-for-HYROX-Exercises\\outputs\\lunge_binary_experiment_20261119\\model_seed5810\\lunge_depth_mlp.json",
+    "path": "D:\\UPenn\\GRASP\\CIS5810\\Final_Project\\Vision-Based-Performance-Degradation-Analysis-for-HYROX-Exercises\\results\\latest_lunge\\model\\lunge_depth_mlp.json",
     "sha256": "f6712a3b0aa5568ca7e20b139d453a8c4ed2e9af40adf44defe45ea29f266469"
   },
   "supported_model_classes": [

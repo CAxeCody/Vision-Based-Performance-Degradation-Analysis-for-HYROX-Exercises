@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "run_id": "20261119T184740Z-dbb0757a",
+  "run_id": "20261120T232456Z-2811ffdc",
   "video_id": "3f55c5b53c0b1a5b",
   "exercise": "sandbag_lunge",
   "pose_variant": "raw",
@@ -94,8 +94,9 @@
     "exercises\\sandbag_lunge.py": "3a99fc00b7f8a66e63e754341ff19bdbbdc67a3796110eca8534014fffe90530",
     "exercises\\sandbag_lunge_assessment.py": "c30ce39c5af576b0a7cae4590a88537d2ba39b44d1c3a6b5f826e3819e79c714",
     "exercises\\sandbag_lunge_depth.py": "10069134289be61024508988f2cf37013edbfa215bb8a7ca0858a0132696ccc9",
-    "exercises\\sandbag_lunge_overlay.py": "e98d003bf54a8ea7054423c5e1d21ee061ffe0791555dc1016521304224ff444",
+    "exercises\\sandbag_lunge_overlay.py": "285b27c880135173d2a8b3785292a917edd846a0facc3cf5d880fc96915effd7",
     "exercises\\wall_ball.py": "1762191fcc4c25809e5fd3fef110da603409307d013b02d22c7fdd6bb26913b9",
+    "exercises\\wall_ball_overlay.py": "d7f0b94eae28d00143e4938251eb0b560c77f503f6bca2875347978b945143f1",
     "exports.py": "2b3ae95da7afdab8a20b7958003f0d2d003b6d46ea8669de35a9f0dfe6f605c0",
     "features.py": "3f828861eb6148fa9f4480f6dfceaac8fc8bf0335c98ab38c0c224420d8779f4",
     "geometry.py": "008b2254e7cedcff920c791bacac1e9137ce048362815b487e43a9b6a8f46916",
