@@ -1,0 +1,7 @@
+Replay suggestions
+
+1. Rep 16, 27.80–28.20 s: replay the transition into the squat. The sampled frames show knee bend at 27.80–27.90 s and apparent ball–hand overlap at 28.10–28.20 s.
+
+2. Compare reps 1 and 16 before changing your descent. The time before sustained knee bend went from 0.23 to 0.57 s. The bend-to-bottom interval changed by only 0.03 s.
+
+Local model reviewed 4 selected comparisons. No visual technique correction was supported. Replay times use the saved frame review for this recording.

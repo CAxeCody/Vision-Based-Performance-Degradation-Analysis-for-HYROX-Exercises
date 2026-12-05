@@ -1,0 +1,9 @@
+{
+  "video_sha256": "1124d527a0f4ac0fe8734f3383d17393187f197745a1e220f074bb1bd79ce2fc",
+  "run_id": "20261118T215014Z-eba83f22",
+  "view_reviewed": true,
+  "reviewer": "Prior view/identity review reused; Codex sampled visual boundary audit 2026-12-02 (nonexpert)",
+  "prior_evidence_sha256": "fa06078680e170ee43421cec2cbea6c94b4a041271ab8306fd3fc87270dd9aa6",
+  "exclusions": [],
+  "scope": "Source suitability only; no new human quality or correctness labels"
+}

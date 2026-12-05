@@ -1,5 +1,7 @@
 # HYROX Shared Vision Pipeline
 
+**Action quality assessment (AQA).** [Start with the reproducible Wall Ball example and lunge adapter guide](docs/AQA_HANDOFF.md). It runs on the frame and repetition tables shipped with this repository. The [sample results](results/wall_ball_aqa/) include the per-rep measurements, the quality and pace plot, and the exact feedback shown in the demo.
+
 **Latest Wall Ball code and results:** [Wall Ball v3 snapshot](results/latest_wall_ball/README.md)
 includes the current MLP checkpoint, labeled features, training results, per-rep
 predictions and the latest English-scoreboard/skeleton video.
@@ -20,8 +22,8 @@ Neither model is enabled in production. See the
 An optional [Wall Ball validity evidence framework](docs/WALL_BALL_VALIDITY.md)
 exports pose proxies and tri-state checks separately from candidate counting.
 An optional [ball tracking baseline](docs/WALL_BALL_TRACKING.md) exports image
-candidates and uncertain contact evidence. Automatic rule certification,
-general-purpose ball detection and overall AQA are not implemented.
+candidates and uncertain contact evidence. A separate downstream AQA module compares
+observable changes within each reviewed camera view.
 
 The [Phase 4C detection audit](docs/BALL_DETECTION_EVALUATION.md) provides blind
 human annotation and frozen Template/CSRT/shape-method evaluation; real accuracy
