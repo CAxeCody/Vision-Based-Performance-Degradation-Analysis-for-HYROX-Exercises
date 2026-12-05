@@ -1,0 +1,19 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Original videos and datasets
+data/
+
+# Local archived video clips; CSV/PNG/Markdown evidence can be tracked separately
+archive/legacy_wall_ball/results/reps/
+archive/legacy_wall_ball/results/reps_v2/
+
+# Local environment and regenerable outputs
+.venv-phase1/
+.venv-hyrox/
+outputs/
+.pytest_cache/

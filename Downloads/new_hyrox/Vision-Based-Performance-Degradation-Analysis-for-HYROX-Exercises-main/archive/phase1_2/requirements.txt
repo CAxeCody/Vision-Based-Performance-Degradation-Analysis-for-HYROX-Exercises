@@ -1,0 +1,8 @@
+# Recommended: Python 3.11 (legacy mp.solutions.pose; do not use Python 3.13).
+# opencv-contrib-python supplies cv2; do not also install opencv-python.
+mediapipe==0.10.21
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+scipy==1.15.2
+matplotlib==3.10.1
+pytest==8.3.5

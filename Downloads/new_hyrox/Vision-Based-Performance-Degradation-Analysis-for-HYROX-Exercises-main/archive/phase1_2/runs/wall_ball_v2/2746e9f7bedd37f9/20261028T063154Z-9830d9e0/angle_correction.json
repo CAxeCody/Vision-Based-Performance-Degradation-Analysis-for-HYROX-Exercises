@@ -1,0 +1,26 @@
+{
+  "left_knee": {
+    "paired_frames": 204,
+    "mean_signed_delta_deg": -12.913501598360128,
+    "mean_absolute_delta_deg": 12.913501598360128,
+    "max_absolute_delta_deg": 30.458124981898152
+  },
+  "right_knee": {
+    "paired_frames": 26,
+    "mean_signed_delta_deg": -17.60161653205028,
+    "mean_absolute_delta_deg": 17.60161653205028,
+    "max_absolute_delta_deg": 27.516880638198145
+  },
+  "left_hip": {
+    "paired_frames": 205,
+    "mean_signed_delta_deg": -11.328502059961847,
+    "mean_absolute_delta_deg": 11.328502059961847,
+    "max_absolute_delta_deg": 26.273013978655555
+  },
+  "right_hip": {
+    "paired_frames": 26,
+    "mean_signed_delta_deg": -14.736824048188378,
+    "mean_absolute_delta_deg": 14.736824048188378,
+    "max_absolute_delta_deg": 23.572570816314382
+  }
+}

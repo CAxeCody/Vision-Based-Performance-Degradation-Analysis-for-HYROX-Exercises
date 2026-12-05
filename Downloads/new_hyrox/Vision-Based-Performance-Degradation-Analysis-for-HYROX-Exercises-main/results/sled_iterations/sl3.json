@@ -1,0 +1,125 @@
+{
+  "steady": {
+    "rate_per_min": {
+      "clips": 50,
+      "DECREASING": 0.0,
+      "INCREASING": 0.0,
+      "NO_CLEAR_TREND": 1.0,
+      "INSUFFICIENT_DATA": 0.0
+    },
+    "peak_separation_torso": {
+      "clips": 50,
+      "DECREASING": 0.0,
+      "INCREASING": 0.0,
+      "NO_CLEAR_TREND": 1.0,
+      "INSUFFICIENT_DATA": 0.0
+    },
+    "mean_torso_lean_deg": {
+      "clips": 50,
+      "DECREASING": 0.0,
+      "INCREASING": 0.0,
+      "NO_CLEAR_TREND": 1.0,
+      "INSUFFICIENT_DATA": 0.0
+    },
+    "elbow_mean_deg": {
+      "clips": 50,
+      "DECREASING": 0.0,
+      "INCREASING": 0.0,
+      "NO_CLEAR_TREND": 1.0,
+      "INSUFFICIENT_DATA": 0.0
+    }
+  },
+  "cadence_slowdown": {
+    "rate_per_min": {
+      "clips": 50,
+      "DECREASING": 1.0,
+      "INCREASING": 0.0,
+      "NO_CLEAR_TREND": 0.0,
+      "INSUFFICIENT_DATA": 0.0
+    },
+    "peak_separation_torso": {
+      "clips": 50,
+      "DECREASING": 0.0,
+      "INCREASING": 0.0,
+      "NO_CLEAR_TREND": 1.0,
+      "INSUFFICIENT_DATA": 0.0
+    },
+    "mean_torso_lean_deg": {
+      "clips": 50,
+      "DECREASING": 0.0,
+      "INCREASING": 0.0,
+      "NO_CLEAR_TREND": 1.0,
+      "INSUFFICIENT_DATA": 0.0
+    },
+    "elbow_mean_deg": {
+      "clips": 50,
+      "DECREASING": 0.0,
+      "INCREASING": 0.0,
+      "NO_CLEAR_TREND": 1.0,
+      "INSUFFICIENT_DATA": 0.0
+    },
+    "separation_amplitude_torso": {
+      "clips": 50,
+      "DECREASING": 0.0,
+      "INCREASING": 0.94,
+      "NO_CLEAR_TREND": 0.06,
+      "INSUFFICIENT_DATA": 0.0
+    }
+  },
+  "stride_shrink": {
+    "rate_per_min": {
+      "clips": 50,
+      "DECREASING": 0.0,
+      "INCREASING": 0.0,
+      "NO_CLEAR_TREND": 1.0,
+      "INSUFFICIENT_DATA": 0.0
+    },
+    "peak_separation_torso": {
+      "clips": 50,
+      "DECREASING": 1.0,
+      "INCREASING": 0.0,
+      "NO_CLEAR_TREND": 0.0,
+      "INSUFFICIENT_DATA": 0.0
+    },
+    "mean_torso_lean_deg": {
+      "clips": 50,
+      "DECREASING": 0.0,
+      "INCREASING": 0.0,
+      "NO_CLEAR_TREND": 1.0,
+      "INSUFFICIENT_DATA": 0.0
+    },
+    "elbow_mean_deg": {
+      "clips": 50,
+      "DECREASING": 0.0,
+      "INCREASING": 0.0,
+      "NO_CLEAR_TREND": 1.0,
+      "INSUFFICIENT_DATA": 0.0
+    },
+    "separation_amplitude_torso": {
+      "clips": 50,
+      "DECREASING": 1.0,
+      "INCREASING": 0.0,
+      "NO_CLEAR_TREND": 0.0,
+      "INSUFFICIENT_DATA": 0.0
+    }
+  },
+  "turns_excluded": {
+    "rate_per_min": {
+      "clips": 50,
+      "DECREASING": 0.0,
+      "INCREASING": 0.0,
+      "NO_CLEAR_TREND": 0.68,
+      "INSUFFICIENT_DATA": 0.32
+    }
+  },
+  "turns_kept": {
+    "rate_per_min": {
+      "clips": 50,
+      "DECREASING": 0.0,
+      "INCREASING": 0.0,
+      "NO_CLEAR_TREND": 0.94,
+      "INSUFFICIENT_DATA": 0.06
+    }
+  },
+  "seeds": 50
+}

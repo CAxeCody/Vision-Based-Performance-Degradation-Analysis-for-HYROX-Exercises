@@ -1,0 +1,4 @@
+rep,start_frame,bottom_frame,extension_frame,end_frame,start_s,bottom_s,extension_s,end_s,duration_s,descent_s,ascent_s,knee_rom_deg,hip_rom_deg,min_knee_deg,min_hip_deg,max_torso_lean_squat_deg,depth_proxy_at_bottom,depth_2d_observation,wrist_height_range_torso,max_wrist_above_shoulder_torso,knee_hip_valid_frame_fraction,feature_reliability,target_hit,hyrox_valid_rep
+1,35,55,72,91,1.3014,2.0451,2.6772,3.3837,2.0823,0.7437,0.6321,133.676,131.883,45.636,47.934,20.331,0.1738,HIP_BELOW_KNEE_2D,0.735,0.8795,1.0,OK,NOT_CHECKED,UNVERIFIED
+2,91,110,127,146,3.3837,4.0901,4.7222,5.4287,2.0451,0.7065,0.6321,137.187,134.343,42.785,45.487,20.5,0.2135,HIP_BELOW_KNEE_2D,0.7518,0.8749,1.0,OK,NOT_CHECKED,UNVERIFIED
+3,146,164,182,199,5.4287,6.098,6.7673,7.3994,1.9707,0.6693,0.6693,134.86,132.017,45.059,47.902,21.546,0.1852,HIP_BELOW_KNEE_2D,0.7895,0.8741,1.0,OK,NOT_CHECKED,UNVERIFIED

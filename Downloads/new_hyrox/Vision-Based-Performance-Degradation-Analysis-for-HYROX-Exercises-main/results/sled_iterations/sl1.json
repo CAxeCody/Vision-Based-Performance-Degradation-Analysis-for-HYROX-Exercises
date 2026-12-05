@@ -1,0 +1,156 @@
+{
+  "naive_vs_filtered": [
+    {
+      "jitter_px": 0,
+      "truth_cycles": 19,
+      "naive": {
+        "mean_cycles": 19.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "filt": {
+        "mean_cycles": 19.0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    {
+      "jitter_px": 1,
+      "truth_cycles": 19,
+      "naive": {
+        "mean_cycles": 20.64,
+        "precision": 0.9205426356589147,
+        "recall": 1.0
+      },
+      "filt": {
+        "mean_cycles": 19.0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    {
+      "jitter_px": 2,
+      "truth_cycles": 19,
+      "naive": {
+        "mean_cycles": 27.48,
+        "precision": 0.6855895196506551,
+        "recall": 0.991578947368421
+      },
+      "filt": {
+        "mean_cycles": 19.0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    {
+      "jitter_px": 5,
+      "truth_cycles": 19,
+      "naive": {
+        "mean_cycles": 54.64,
+        "precision": 0.1603221083455344,
+        "recall": 0.4610526315789474
+      },
+      "filt": {
+        "mean_cycles": 19.0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    }
+  ],
+  "zoom": [
+    {
+      "zoom": 0.6,
+      "cycles": 15,
+      "torso_length_px": 60.20664415162169,
+      "peak_separation_px": 47.47398716723796,
+      "peak_separation_torso": 0.7885174109302889
+    },
+    {
+      "zoom": 1.0,
+      "cycles": 15,
+      "torso_length_px": 100.34440691936945,
+      "peak_separation_px": 79.12331194539658,
+      "peak_separation_torso": 0.788517410930289
+    },
+    {
+      "zoom": 1.4,
+      "cycles": 15,
+      "torso_length_px": 140.48216968711725,
+      "peak_separation_px": 110.77263672355521,
+      "peak_separation_torso": 0.7885174109302889
+    }
+  ],
+  "smoothing_confound": [
+    {
+      "smooth_s": 0.33,
+      "steps_per_s": 1.0,
+      "amplitude": 0.7118700565068369,
+      "peak_only": 0.7995675180072445,
+      "truth": 0.8
+    },
+    {
+      "smooth_s": 0.33,
+      "steps_per_s": 1.5,
+      "amplitude": 0.6640061863789095,
+      "peak_only": 0.7957860339558198,
+      "truth": 0.8
+    },
+    {
+      "smooth_s": 0.33,
+      "steps_per_s": 2.0,
+      "amplitude": 0.6122070860533891,
+      "peak_only": 0.7915525866107562,
+      "truth": 0.8
+    },
+    {
+      "smooth_s": 0.33,
+      "steps_per_s": 2.5,
+      "amplitude": 0.5598169280531914,
+      "peak_only": 0.7882294897038761,
+      "truth": 0.8
+    },
+    {
+      "smooth_s": 0.33,
+      "steps_per_s": 3.0,
+      "amplitude": 0.4875158586060376,
+      "peak_only": 0.7702733795579192,
+      "truth": 0.8
+    },
+    {
+      "smooth_s": 0.1,
+      "steps_per_s": 1.0,
+      "amplitude": 0.7694051346306843,
+      "peak_only": 0.810134173443156,
+      "truth": 0.8
+    },
+    {
+      "smooth_s": 0.1,
+      "steps_per_s": 1.5,
+      "amplitude": 0.7477497424602345,
+      "peak_only": 0.8026566819881207,
+      "truth": 0.8
+    },
+    {
+      "smooth_s": 0.1,
+      "steps_per_s": 2.0,
+      "amplitude": 0.7292872047131805,
+      "peak_only": 0.7989624235204226,
+      "truth": 0.8
+    },
+    {
+      "smooth_s": 0.1,
+      "steps_per_s": 2.5,
+      "amplitude": 0.7164208465293987,
+      "peak_only": 0.7998090567301767,
+      "truth": 0.8
+    },
+    {
+      "smooth_s": 0.1,
+      "steps_per_s": 3.0,
+      "amplitude": 0.6965543246666909,
+      "peak_only": 0.79629071700008,
+      "truth": 0.8
+    }
+  ],
+  "seeds": 50
+}
