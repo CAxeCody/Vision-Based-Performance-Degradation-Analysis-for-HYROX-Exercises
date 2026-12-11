@@ -1,0 +1,16 @@
+{
+  "tests_passed": 68,
+  "tests_skipped": 1,
+  "decoded_frames": 111,
+  "fps": 30.0,
+  "width": 688,
+  "height": 960,
+  "depth_counts": {
+    "green": 2,
+    "yellow": 0,
+    "red": 0,
+    "Unverified": 0
+  },
+  "short_clip_abstention_verified": true,
+  "test_scope": "Lunge AQA, lunge depth/segmentation, event evaluation, shared overlay and pipeline; synthetic tests are not AQA accuracy labels"
+}

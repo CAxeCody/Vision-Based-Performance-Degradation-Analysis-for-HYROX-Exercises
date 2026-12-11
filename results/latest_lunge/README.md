@@ -9,6 +9,7 @@ A single entry point for the current model, demonstration and evaluation.
 - [Current checkpoint](model/lunge_depth_mlp.json) and [model pointer](current_depth_model.json).
 - [Reviewed feature dataset](model/labeled_dataset.csv), [predictions](model/predictions.csv), [metrics](model/metrics.json).
 - [Detection baseline evaluation](evaluation/README.md).
+- [Descriptive AQA report and video](aqa/README.md): same-leg comparisons, evidence gates and actual dataset inventory.
 
 ## Structure
 
@@ -20,6 +21,7 @@ latest_lunge/
   model/                       Model, labels, splits, training and predictions
   example/                     Full sl1 analysis and silent skeleton/depth video
   evaluation/                  Detection benchmark and pose-review evidence
+  aqa/                         Descriptive AQA example, feedback and inventory
 ```
 
 ## What is trained

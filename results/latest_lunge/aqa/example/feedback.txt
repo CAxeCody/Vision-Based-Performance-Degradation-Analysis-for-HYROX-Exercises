@@ -1,0 +1,8 @@
+Lunge AQA: insufficient_comparison_evidence
+Accepted cycles: 2; eligible for comparison: 2
+Insufficient reviewed same-front-leg reference repetitions. No overall score is assigned.
+Detected complete cycles only; true repetition recall is unknown for this run.
+2D angles and leading-leg proxies are viewpoint dependent.
+Engineering review bands are not validated technique limits.
+No physiological fatigue, physical contact, or full-validity certification.
+Depth model generalization and AQA candidate accuracy are not independently established.

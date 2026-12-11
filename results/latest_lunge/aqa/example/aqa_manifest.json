@@ -1,0 +1,24 @@
+{
+  "version": "lunge_aqa_v1",
+  "source_analysis": "D:\\UPenn\\GRASP\\CIS5810\\Final_Project\\Vision-Based-Performance-Degradation-Analysis-for-HYROX-Exercises\\results\\latest_lunge\\example",
+  "input_sha256": {
+    "manifest.json": "9bf03c7c5661644ae30943b3c37349796a86e4e8fc34058c08b1a677844800b4",
+    "repetitions.csv": "ff1f5a48e701be2dece15824832142669aae35a37108fc4b52103ed6b2f56f11",
+    "sandbag_lunge_repetitions.csv": "34cc6705684e215632a94f5a441f8703bcf6d6149e5eb3fb04cbb92c346a2b87",
+    "sandbag_lunge_frames.csv": "dfe6f0c059864156d28dbe0d78d1619a7acbf8a36a526dcd3fa909fc1fcbc0b8",
+    "lunge_depth_assessment.csv": "c2f2eb09f38a420eed95b4ee35b647b96c2c1c7b871ef88a7b92b47f858c60f9"
+  },
+  "review_sha256": "ddfa2ebabbf0aa40412cb4c2feb7c7493bf7e40fbc334b54063a43af488dd08a",
+  "shared_engine_source": "origin/codex/wall-ball-aqa@20a659b254c74f0fcebc9fba115a5be0b38208cc",
+  "code_sha256": {
+    "run_lunge_aqa.py": "1fc0a8d9f13b617f07033518d4567623d87c91da306af8cbf86787a009b9b96b",
+    "core.py": "3331de886c129d3e7a29ad8483446a05f0249ad8e0133e1957de28ff52ffb9b8",
+    "sandbag_lunge.py": "a3868b41fb7053fe45408f59543b9cabb3ea781c7e1606a95f1165f662c52a4c"
+  },
+  "mediapipe_run": false,
+  "model_trained": false,
+  "segmentation_changed": false,
+  "shared_inputs_unchanged": true,
+  "independent_aqa_labels_provided": false,
+  "quality_accuracy": null
+}
