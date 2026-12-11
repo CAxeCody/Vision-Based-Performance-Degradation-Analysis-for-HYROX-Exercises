@@ -73,6 +73,11 @@ is now trained on 24 samples, including only one usable yellow; it has no red cl
 and no independent yellow evaluation. Missing evidence/checkpoints produce Unverified.
 See the [unified lunge guide](docs/SANDBAG_LUNGES.md) for the current file map and commands.
 
+The optional [lunge AQA review](docs/LUNGE_AQA.md) now reuses the shared comparison
+engine for same-front-leg rhythm, motion-range and torso measurements. It exports
+review evidence and early/late descriptors, with abstention when observations or
+references are insufficient; no learned overall quality or fatigue score is claimed.
+
 ## Setup and execution
 
 Use Python 3.10 or 3.11. The existing Wall Ball environment is `.venv-phase1`.

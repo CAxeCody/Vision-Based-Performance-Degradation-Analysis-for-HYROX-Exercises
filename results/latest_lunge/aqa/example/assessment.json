@@ -1,0 +1,606 @@
+{
+  "version": "lunge_aqa_v1",
+  "exercise": "sandbag_lunge",
+  "video_id": "3f55c5b53c0b1a5b",
+  "run_id": "20261120T232456Z-2811ffdc",
+  "fps": 30.0,
+  "source_sha256": "3f55c5b53c0b1a5b9e385453e623cf741020d9e68754ea276495407a6b689b73",
+  "view_reviewed": true,
+  "status": "insufficient_comparison_evidence",
+  "accepted_repetitions": 2,
+  "eligible_repetitions": 2,
+  "records": [
+    {
+      "rep_id": 1,
+      "start_frame": 33,
+      "end_frame": 57,
+      "bottom_frame": 40,
+      "extension_frame": 56,
+      "leading_leg": "right",
+      "eligible": true,
+      "blocked_reasons": [],
+      "depth_color": "green",
+      "depth_source": "mlp",
+      "overall_validity": "unverified",
+      "metrics": {
+        "duration_s": {
+          "value": 0.8,
+          "coverage": 1.0,
+          "stable": true,
+          "reason": "frozen_boundaries",
+          "start_frame": 33,
+          "end_frame": 57
+        },
+        "descent_s": {
+          "value": 0.23333333333333334,
+          "coverage": 1.0,
+          "stable": true,
+          "reason": "frozen_boundaries",
+          "start_frame": 33,
+          "end_frame": 40
+        },
+        "ascent_s": {
+          "value": 0.5333333333333333,
+          "coverage": 1.0,
+          "stable": true,
+          "reason": "frozen_boundaries",
+          "start_frame": 40,
+          "end_frame": 56
+        },
+        "leading_knee_range_deg": {
+          "value": 76.19999855718162,
+          "coverage": 1.0,
+          "stable": true,
+          "reason": "observed_stable",
+          "start_frame": 33,
+          "end_frame": 57
+        },
+        "torso_excursion_deg": {
+          "value": 18.959261188041896,
+          "coverage": 1.0,
+          "stable": true,
+          "reason": "observed_stable",
+          "start_frame": 33,
+          "end_frame": 57
+        }
+      }
+    },
+    {
+      "rep_id": 2,
+      "start_frame": 74,
+      "end_frame": 101,
+      "bottom_frame": 82,
+      "extension_frame": 100,
+      "leading_leg": "left",
+      "eligible": true,
+      "blocked_reasons": [],
+      "depth_color": "green",
+      "depth_source": "mlp",
+      "overall_validity": "unverified",
+      "metrics": {
+        "duration_s": {
+          "value": 0.9,
+          "coverage": 0.9629629629629629,
+          "stable": true,
+          "reason": "frozen_boundaries",
+          "start_frame": 74,
+          "end_frame": 101
+        },
+        "descent_s": {
+          "value": 0.26666666666666666,
+          "coverage": 0.9629629629629629,
+          "stable": true,
+          "reason": "frozen_boundaries",
+          "start_frame": 74,
+          "end_frame": 82
+        },
+        "ascent_s": {
+          "value": 0.6,
+          "coverage": 0.9629629629629629,
+          "stable": true,
+          "reason": "frozen_boundaries",
+          "start_frame": 82,
+          "end_frame": 100
+        },
+        "leading_knee_range_deg": {
+          "value": 77.18370603053171,
+          "coverage": 1.0,
+          "stable": true,
+          "reason": "observed_stable",
+          "start_frame": 74,
+          "end_frame": 101
+        },
+        "torso_excursion_deg": {
+          "value": 27.546846886111695,
+          "coverage": 1.0,
+          "stable": true,
+          "reason": "observed_stable",
+          "start_frame": 74,
+          "end_frame": 101
+        }
+      }
+    }
+  ],
+  "findings": [
+    {
+      "rep_id": 2,
+      "metric": "duration_s",
+      "dimension": "rhythm",
+      "unit": "s",
+      "value": 0.9,
+      "reference_median": 0.9,
+      "reference_rep_ids": [
+        2
+      ],
+      "delta": null,
+      "tolerance": 0.18000000000000002,
+      "status": "unverified",
+      "reason": "insufficient_independent_reference_reps",
+      "coverage": 0.9629629629629629,
+      "stable": true,
+      "evidence_start_frame": 74,
+      "evidence_end_frame": 101,
+      "comparison_group": "sl1_continuous_view",
+      "leading_leg": "left"
+    },
+    {
+      "rep_id": 2,
+      "metric": "descent_s",
+      "dimension": "rhythm",
+      "unit": "s",
+      "value": 0.26666666666666666,
+      "reference_median": 0.26666666666666666,
+      "reference_rep_ids": [
+        2
+      ],
+      "delta": null,
+      "tolerance": 0.1,
+      "status": "unverified",
+      "reason": "insufficient_independent_reference_reps",
+      "coverage": 0.9629629629629629,
+      "stable": true,
+      "evidence_start_frame": 74,
+      "evidence_end_frame": 82,
+      "comparison_group": "sl1_continuous_view",
+      "leading_leg": "left"
+    },
+    {
+      "rep_id": 2,
+      "metric": "ascent_s",
+      "dimension": "rhythm",
+      "unit": "s",
+      "value": 0.6,
+      "reference_median": 0.6,
+      "reference_rep_ids": [
+        2
+      ],
+      "delta": null,
+      "tolerance": 0.12,
+      "status": "unverified",
+      "reason": "insufficient_independent_reference_reps",
+      "coverage": 0.9629629629629629,
+      "stable": true,
+      "evidence_start_frame": 82,
+      "evidence_end_frame": 100,
+      "comparison_group": "sl1_continuous_view",
+      "leading_leg": "left"
+    },
+    {
+      "rep_id": 2,
+      "metric": "leading_knee_range_deg",
+      "dimension": "motion_range",
+      "unit": "deg",
+      "value": 77.18370603053171,
+      "reference_median": 77.18370603053171,
+      "reference_rep_ids": [
+        2
+      ],
+      "delta": null,
+      "tolerance": 11.577555904579755,
+      "status": "unverified",
+      "reason": "insufficient_independent_reference_reps",
+      "coverage": 1.0,
+      "stable": true,
+      "evidence_start_frame": 74,
+      "evidence_end_frame": 101,
+      "comparison_group": "sl1_continuous_view",
+      "leading_leg": "left"
+    },
+    {
+      "rep_id": 2,
+      "metric": "torso_excursion_deg",
+      "dimension": "trunk_control",
+      "unit": "deg",
+      "value": 27.546846886111695,
+      "reference_median": 27.546846886111695,
+      "reference_rep_ids": [
+        2
+      ],
+      "delta": null,
+      "tolerance": 6.886711721527924,
+      "status": "unverified",
+      "reason": "insufficient_independent_reference_reps",
+      "coverage": 1.0,
+      "stable": true,
+      "evidence_start_frame": 74,
+      "evidence_end_frame": 101,
+      "comparison_group": "sl1_continuous_view",
+      "leading_leg": "left"
+    },
+    {
+      "rep_id": 1,
+      "metric": "duration_s",
+      "dimension": "rhythm",
+      "unit": "s",
+      "value": 0.8,
+      "reference_median": 0.8,
+      "reference_rep_ids": [
+        1
+      ],
+      "delta": null,
+      "tolerance": 0.16000000000000003,
+      "status": "unverified",
+      "reason": "insufficient_independent_reference_reps",
+      "coverage": 1.0,
+      "stable": true,
+      "evidence_start_frame": 33,
+      "evidence_end_frame": 57,
+      "comparison_group": "sl1_continuous_view",
+      "leading_leg": "right"
+    },
+    {
+      "rep_id": 1,
+      "metric": "descent_s",
+      "dimension": "rhythm",
+      "unit": "s",
+      "value": 0.23333333333333334,
+      "reference_median": 0.23333333333333334,
+      "reference_rep_ids": [
+        1
+      ],
+      "delta": null,
+      "tolerance": 0.1,
+      "status": "unverified",
+      "reason": "insufficient_independent_reference_reps",
+      "coverage": 1.0,
+      "stable": true,
+      "evidence_start_frame": 33,
+      "evidence_end_frame": 40,
+      "comparison_group": "sl1_continuous_view",
+      "leading_leg": "right"
+    },
+    {
+      "rep_id": 1,
+      "metric": "ascent_s",
+      "dimension": "rhythm",
+      "unit": "s",
+      "value": 0.5333333333333333,
+      "reference_median": 0.5333333333333333,
+      "reference_rep_ids": [
+        1
+      ],
+      "delta": null,
+      "tolerance": 0.10666666666666667,
+      "status": "unverified",
+      "reason": "insufficient_independent_reference_reps",
+      "coverage": 1.0,
+      "stable": true,
+      "evidence_start_frame": 40,
+      "evidence_end_frame": 56,
+      "comparison_group": "sl1_continuous_view",
+      "leading_leg": "right"
+    },
+    {
+      "rep_id": 1,
+      "metric": "leading_knee_range_deg",
+      "dimension": "motion_range",
+      "unit": "deg",
+      "value": 76.19999855718162,
+      "reference_median": 76.19999855718162,
+      "reference_rep_ids": [
+        1
+      ],
+      "delta": null,
+      "tolerance": 11.429999783577243,
+      "status": "unverified",
+      "reason": "insufficient_independent_reference_reps",
+      "coverage": 1.0,
+      "stable": true,
+      "evidence_start_frame": 33,
+      "evidence_end_frame": 57,
+      "comparison_group": "sl1_continuous_view",
+      "leading_leg": "right"
+    },
+    {
+      "rep_id": 1,
+      "metric": "torso_excursion_deg",
+      "dimension": "trunk_control",
+      "unit": "deg",
+      "value": 18.959261188041896,
+      "reference_median": 18.959261188041896,
+      "reference_rep_ids": [
+        1
+      ],
+      "delta": null,
+      "tolerance": 5.0,
+      "status": "unverified",
+      "reason": "insufficient_independent_reference_reps",
+      "coverage": 1.0,
+      "stable": true,
+      "evidence_start_frame": 33,
+      "evidence_end_frame": 57,
+      "comparison_group": "sl1_continuous_view",
+      "leading_leg": "right"
+    }
+  ],
+  "definitions": [
+    {
+      "key": "duration_s",
+      "dimension": "rhythm",
+      "unit": "s",
+      "definition": "Frozen half-open cycle duration.",
+      "floor": 0.1,
+      "relative_floor": 0.2
+    },
+    {
+      "key": "descent_s",
+      "dimension": "rhythm",
+      "unit": "s",
+      "definition": "Frozen start to bottom.",
+      "floor": 0.1,
+      "relative_floor": 0.2
+    },
+    {
+      "key": "ascent_s",
+      "dimension": "rhythm",
+      "unit": "s",
+      "definition": "Frozen bottom to extension; not force or power.",
+      "floor": 0.1,
+      "relative_floor": 0.2
+    },
+    {
+      "key": "leading_knee_range_deg",
+      "dimension": "motion_range",
+      "unit": "deg",
+      "definition": "95th minus 5th percentile of observed leading-knee pixel angles.",
+      "floor": 8.0,
+      "relative_floor": 0.15
+    },
+    {
+      "key": "torso_excursion_deg",
+      "dimension": "trunk_control",
+      "unit": "deg",
+      "definition": "90th minus 10th percentile of observed leading-side unsigned torso lean.",
+      "floor": 5.0,
+      "relative_floor": 0.25
+    }
+  ],
+  "comparison_groups": [
+    {
+      "group_id": "sl1_continuous_view",
+      "rep_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "references": [
+    {
+      "group_id": "sl1_continuous_view",
+      "leading_leg": "left",
+      "reference_rep_ids": [
+        2
+      ]
+    },
+    {
+      "group_id": "sl1_continuous_view",
+      "leading_leg": "right",
+      "reference_rep_ids": [
+        1
+      ]
+    }
+  ],
+  "group_trends": {
+    "sl1_continuous_view:left": {
+      "duration_s": {
+        "n": 1,
+        "unit": "s",
+        "first_ids": [],
+        "last_ids": [],
+        "first_median": null,
+        "last_median": null,
+        "change": null,
+        "slope_per_rep": null,
+        "relative_change": null
+      },
+      "descent_s": {
+        "n": 1,
+        "unit": "s",
+        "first_ids": [],
+        "last_ids": [],
+        "first_median": null,
+        "last_median": null,
+        "change": null,
+        "slope_per_rep": null,
+        "relative_change": null
+      },
+      "ascent_s": {
+        "n": 1,
+        "unit": "s",
+        "first_ids": [],
+        "last_ids": [],
+        "first_median": null,
+        "last_median": null,
+        "change": null,
+        "slope_per_rep": null,
+        "relative_change": null
+      },
+      "leading_knee_range_deg": {
+        "n": 1,
+        "unit": "deg",
+        "first_ids": [],
+        "last_ids": [],
+        "first_median": null,
+        "last_median": null,
+        "change": null,
+        "slope_per_rep": null,
+        "relative_change": null
+      },
+      "torso_excursion_deg": {
+        "n": 1,
+        "unit": "deg",
+        "first_ids": [],
+        "last_ids": [],
+        "first_median": null,
+        "last_median": null,
+        "change": null,
+        "slope_per_rep": null,
+        "relative_change": null
+      }
+    },
+    "sl1_continuous_view:right": {
+      "duration_s": {
+        "n": 1,
+        "unit": "s",
+        "first_ids": [],
+        "last_ids": [],
+        "first_median": null,
+        "last_median": null,
+        "change": null,
+        "slope_per_rep": null,
+        "relative_change": null
+      },
+      "descent_s": {
+        "n": 1,
+        "unit": "s",
+        "first_ids": [],
+        "last_ids": [],
+        "first_median": null,
+        "last_median": null,
+        "change": null,
+        "slope_per_rep": null,
+        "relative_change": null
+      },
+      "ascent_s": {
+        "n": 1,
+        "unit": "s",
+        "first_ids": [],
+        "last_ids": [],
+        "first_median": null,
+        "last_median": null,
+        "change": null,
+        "slope_per_rep": null,
+        "relative_change": null
+      },
+      "leading_knee_range_deg": {
+        "n": 1,
+        "unit": "deg",
+        "first_ids": [],
+        "last_ids": [],
+        "first_median": null,
+        "last_median": null,
+        "change": null,
+        "slope_per_rep": null,
+        "relative_change": null
+      },
+      "torso_excursion_deg": {
+        "n": 1,
+        "unit": "deg",
+        "first_ids": [],
+        "last_ids": [],
+        "first_median": null,
+        "last_median": null,
+        "change": null,
+        "slope_per_rep": null,
+        "relative_change": null
+      }
+    }
+  },
+  "bilateral_comparisons": [
+    {
+      "comparison_group": "sl1_continuous_view",
+      "metric": "duration_s",
+      "unit": "s",
+      "left_rep_ids": [
+        2
+      ],
+      "right_rep_ids": [
+        1
+      ],
+      "left_median": null,
+      "right_median": null,
+      "right_minus_left": null,
+      "status": "insufficient_evidence"
+    },
+    {
+      "comparison_group": "sl1_continuous_view",
+      "metric": "descent_s",
+      "unit": "s",
+      "left_rep_ids": [
+        2
+      ],
+      "right_rep_ids": [
+        1
+      ],
+      "left_median": null,
+      "right_median": null,
+      "right_minus_left": null,
+      "status": "insufficient_evidence"
+    },
+    {
+      "comparison_group": "sl1_continuous_view",
+      "metric": "ascent_s",
+      "unit": "s",
+      "left_rep_ids": [
+        2
+      ],
+      "right_rep_ids": [
+        1
+      ],
+      "left_median": null,
+      "right_median": null,
+      "right_minus_left": null,
+      "status": "insufficient_evidence"
+    },
+    {
+      "comparison_group": "sl1_continuous_view",
+      "metric": "leading_knee_range_deg",
+      "unit": "deg",
+      "left_rep_ids": [
+        2
+      ],
+      "right_rep_ids": [
+        1
+      ],
+      "left_median": null,
+      "right_median": null,
+      "right_minus_left": null,
+      "status": "insufficient_evidence"
+    },
+    {
+      "comparison_group": "sl1_continuous_view",
+      "metric": "torso_excursion_deg",
+      "unit": "deg",
+      "left_rep_ids": [
+        2
+      ],
+      "right_rep_ids": [
+        1
+      ],
+      "left_median": null,
+      "right_median": null,
+      "right_minus_left": null,
+      "status": "insufficient_evidence"
+    }
+  ],
+  "quality_score": null,
+  "degradation_score": null,
+  "reference_role": "first_three_eligible_same_front_leg_within_reviewed_view; not expert quality labels",
+  "limitations": [
+    "Detected complete cycles only; true repetition recall is unknown for this run.",
+    "2D angles and leading-leg proxies are viewpoint dependent.",
+    "Engineering review bands are not validated technique limits.",
+    "No physiological fatigue, physical contact, or full-validity certification.",
+    "Depth model generalization and AQA candidate accuracy are not independently established."
+  ]
+}

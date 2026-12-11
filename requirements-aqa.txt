@@ -1,0 +1,3 @@
+# Descriptive AQA reports and the existing shared video display.
+-r requirements-visualization.txt
+matplotlib>=3.7,<4

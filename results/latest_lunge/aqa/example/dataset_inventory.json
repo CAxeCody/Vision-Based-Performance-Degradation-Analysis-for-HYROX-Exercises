@@ -1,0 +1,35 @@
+{
+  "video_files": 15,
+  "unique_video_hashes": 15,
+  "annotation_records": 66,
+  "complete_annotation_records": 58,
+  "feature_snapshot_rows": 66,
+  "excluded_snapshot_rows": 37,
+  "depth_model_splits": {
+    "train": {
+      "repetitions": 24,
+      "labels": {
+        "green": 23,
+        "yellow": 1
+      }
+    },
+    "validation": {
+      "repetitions": 2,
+      "labels": {
+        "green": 2
+      }
+    },
+    "test": {
+      "repetitions": 3,
+      "labels": {
+        "green": 3
+      }
+    }
+  },
+  "source_sha256": {
+    "annotations\\sandbag_lunge_bottoms.csv": "930092c3391806179b78156159c874e1e74bb1f2865260bca43975e1a669fcc6",
+    "results\\latest_lunge\\model\\labeled_dataset.csv": "7ee069ce6b0d680174971d539eb9cf42586057fe54a5d4bd9ecabb83c9428f85",
+    "results\\latest_lunge\\model\\excluded_samples.csv": "d6815b8b474ecb25ff65073a247ac2fc691df4f8980d3e84c731c3897daf16b8"
+  },
+  "note": "Snapshot inventory, not independent subjects or AQA training examples. AQA comparisons are rule-based and have no training set."
+}

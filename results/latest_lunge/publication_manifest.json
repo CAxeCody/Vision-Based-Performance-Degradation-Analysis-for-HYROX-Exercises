@@ -26,6 +26,21 @@
     "No physiological fatigue, overall validity or automatic ground-contact detector."
   ],
   "file_hashes": {
+    "aqa/example/annotated.mp4": "99ba519b7e567b8758ce3116d3ba8baf1f0824116a7ed2a305c9becc569677a2",
+    "aqa/example/aqa_manifest.json": "08bf8f8245cee96fc7e0bc7e15d0a57a3171981cd17bcca9a8d6aa2e76b8dc90",
+    "aqa/example/assessment.json": "d635b732969d3b8f3984d4bc672c72eab0fc1b835c49a4cb3d3fe067df73eac2",
+    "aqa/example/dataset_inventory.json": "0c3536f0558be615415558ea9a86be23a53451488b662642ea449c4421fe65b7",
+    "aqa/example/feedback.txt": "71117e43be6d93e18b173e7421b532354e6d5f26f3e92f3bd771885e02b380ca",
+    "aqa/example/findings.csv": "f61281c63f49a2053a45ff3ffa9921a4a20a2f1f82a432feb23b70732ed8dc2f",
+    "aqa/example/lunge_depth_assessment.csv": "e438427b9a442302598d06be4e316dae0f7c52a3c78cebed5915d3935ef0f3e5",
+    "aqa/example/preview.png": "90f68e7583405756d7879b520582f6a988ff290a0cc6738892b476cbc6504dda",
+    "aqa/example/quality_trends.png": "ff8776dbc4aedd11244959758eb30517cc0bcbc417b13487eb7ed901cf47b948",
+    "aqa/example/render_manifest.json": "c90eaa828581789792403abda8dc7e8c53926d00b2a29c609fa1f7577f6480c5",
+    "aqa/example/report.html": "45ade705b871558bab1230216a2a151b3204e9787d73ae8beb1c1278491b9c1a",
+    "aqa/example/review_config.json": "1f851df02fc0324d71838b6b503abbe82316abda93995f9a71af618093dec660",
+    "aqa/example/review_template.json": "8bd588e1ce2aa5fc669eaf7b73ff54fb287d4a9d4faad6c14b32e0665f65f989",
+    "aqa/README.md": "a9948671f9319dcd008debc246d10fd9c5b79fa44538173805e7a324e3c13cbb",
+    "aqa/verification.json": "d3cc58f70b4a583e26bd4b4e3aa2d52397879018dfbfe2e2b9047c397a9ba973",
     "current_depth_model.json": "267c30ad5bb27cb269400a2b18dd0c26f33f52d153efe5af0aba7d20fc87a7a7",
     "evaluation/annotation_source.json": "78a72b25576fca1d4b10fff15710779ce6514668b0fdd45c3a33dfbbd4c61cd1",
     "evaluation/evaluation.json": "3268e54fe2f42b2087dccfecc95a07603f8e96293ea2e6263ba38a5ecdfa4a6d",
@@ -69,7 +84,7 @@
     "model/training_and_confusion.png": "cc26cf6f49dbb4c5d1c61f56517256678ccce33f8d4628dfc56b6ce109aff84b",
     "model/training_history.csv": "0546ac39575dd4eac270e6bb5337bf0db7b0d16cf0704261fa13bfb0548f6f46",
     "model/training_manifest.json": "85e0ba77aebc32fcfc692d43fb8fa40d63e71f5cab86c589beb84eedad1bd663",
-    "README.md": "f61ab5e303bbe5fc1927728fef6ced44988ab93427eac6085675a176178d202e"
+    "README.md": "b9803bbfc80409264d9d499802af07b3e10253e2448f2cd7c3e0eae3ed8862e5"
   },
   "cleanup": {
     "date": "2026-11-20",
@@ -99,5 +114,13 @@
       "validate_rows"
     ],
     "lunge_model_changed": false
+  },
+  "aqa_update": {
+    "version": "lunge_aqa_v1",
+    "entry": "aqa/README.md",
+    "training_data_added": false,
+    "quality_score_validated": false,
+    "source_run_unchanged": true,
+    "real_example": "two detected cycles; insufficient same-front-leg reference repetitions"
   }
 }

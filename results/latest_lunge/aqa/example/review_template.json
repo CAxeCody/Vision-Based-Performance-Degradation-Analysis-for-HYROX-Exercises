@@ -1,0 +1,16 @@
+{
+  "video_sha256": "3f55c5b53c0b1a5b9e385453e623cf741020d9e68754ea276495407a6b689b73",
+  "run_id": "20261120T232456Z-2811ffdc",
+  "reviewer": "",
+  "view_reviewed": false,
+  "comparison_groups": [
+    {
+      "group_id": "sl1_continuous_view",
+      "rep_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "exclusions": []
+}
